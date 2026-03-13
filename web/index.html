@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>书签</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__row">
+        <div id="brand" class="header__brand">书签</div>
+        <div class="header__actions">
+          <a class="fileBtn" href="./admin.html" rel="noopener">管理后台</a>
+        </div>
+      </div>
+      <div class="header__row header__row--tools">
+        <div class="tool tool--grow">
+          <label for="searchInput">搜索</label>
+          <input id="searchInput" type="search" placeholder="标题 / URL / 描述 / 标签 / 分组" />
+        </div>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </header>
+
+    <main class="mainView">
+      <aside class="sidebar">
+        <div class="sidebar__title">分组</div>
+        <ul id="groupList" class="groupList"></ul>
+      </aside>
+      <section>
+        <div id="sections"></div>
+      </section>
+      <aside class="rightCol">
+        <section class="panel">
+          <div class="panel__header">
+            <div class="panel__title">最近访问</div>
+            <div class="panel__meta" id="recentMeta"></div>
+          </div>
+          <ul id="recentList" class="statsList"></ul>
+        </section>
+        <section class="panel">
+          <div class="panel__header">
+            <div class="panel__title">Top 访问</div>
+            <div class="panel__meta" id="topMeta"></div>
+          </div>
+          <ul id="topList" class="statsList"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <script type="module" src="./view.js"></script>
+  </body>
+</html>

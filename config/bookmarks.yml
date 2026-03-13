@@ -1,0 +1,4171 @@
+version: 1
+title: 书签示例
+groups:
+  - id: ""
+    name: 开发
+    items:
+      - title: MDN Web Docs
+        url: https://developer.mozilla.org/
+        tags:
+          - docs
+          - web
+        desc: Web 开发文档
+        addedAt: "2026-03-12T00:00:00.000Z"
+        updatedAt: ""
+      - title: GitHub
+        url: https://github.com/
+        tags:
+          - code
+        desc: 代码托管
+        addedAt: "2026-03-12T00:00:00.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 工具
+    items:
+      - title: JSON Formatter
+        url: https://jsonformatter.org/
+        tags:
+          - tool
+        desc: JSON 格式化
+        addedAt: "2026-03-12T00:00:00.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 工具/推荐
+    items:
+      - title: 自动生产头像
+        url: https://thispersondoesnotexist.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-02-18T01:59:50.000Z"
+        updatedAt: ""
+      - title: Git - Book
+        url: https://git-scm.com/book/zh/v2
+        tags: []
+        desc: ""
+        addedAt: "2019-02-26T02:14:14.000Z"
+        updatedAt: ""
+      - title: Sphere Engine
+        url: https://sphere-engine.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-02-27T02:25:11.000Z"
+        updatedAt: ""
+      - title: 头像自动生成
+        url: https://www.thiswaifudoesnotexist.net/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-01T04:53:36.000Z"
+        updatedAt: ""
+      - title: Introduction to memory management — Memory Management Reference 4.0 documentation
+        url: https://www.memorymanagement.org/mmref/index.html
+        tags: []
+        desc: ""
+        addedAt: "2019-03-11T13:14:46.000Z"
+        updatedAt: ""
+      - title: "Bundler: The best way to manage a Ruby application's gems"
+        url: https://bundler.io/v2.0/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-12T07:15:07.000Z"
+        updatedAt: ""
+      - title: convert anything to anything - CloudConvert
+        url: https://cloudconvert.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-13T08:55:20.000Z"
+        updatedAt: ""
+      - title: Automate the Boring Stuff with Python
+        url: https://automatetheboringstuff.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-02T02:28:16.000Z"
+        updatedAt: ""
+      - title: ASCIIFlow Infinity
+        url: http://asciiflow.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-02T02:54:50.000Z"
+        updatedAt: ""
+      - title: Free Programming Books – GoalKicker.com
+        url: https://goalkicker.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-10T03:15:27.000Z"
+        updatedAt: ""
+      - title: PureRef-照片处理软件
+        url: https://www.pureref.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-25T02:58:26.000Z"
+        updatedAt: ""
+      - title: code2flow - online interactive code to flowchart converter
+        url: https://code2flow.com/app
+        tags: []
+        desc: ""
+        addedAt: "2019-04-25T03:22:13.000Z"
+        updatedAt: ""
+      - title: Visualizing Concurrency in Go · divan's blog
+        url: https://divan.dev/posts/go_concurrency_visualize/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-06T01:32:12.000Z"
+        updatedAt: ""
+      - title: 2018 更新下vim 插件 - orienlu's Learning Zone - CSDN博客
+        url: https://blog.csdn.net/qq_18150497/article/details/81944320
+        tags: []
+        desc: ""
+        addedAt: "2019-05-07T12:30:56.000Z"
+        updatedAt: ""
+      - title: Desmos | Graphing Calculator
+        url: https://www.desmos.com/calculator
+        tags: []
+        desc: ""
+        addedAt: "2019-05-13T01:26:41.000Z"
+        updatedAt: ""
+      - title: High Performance Go Workshop
+        url: https://dave.cheney.net/high-performance-go-workshop/gopherchina-2019.html
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:13:25.000Z"
+        updatedAt: ""
+      - title: Typora — a markdown editor, markdown reader.
+        url: https://www.typora.io/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:19:49.000Z"
+        updatedAt: ""
+      - title: CodeExpander - A Smart GitHub Gist Client With The TextExpander Feature.
+        url: https://once.work/v/master/#xia-zai
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:26:13.000Z"
+        updatedAt: ""
+      - title: Termius
+        url: https://termius.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T06:15:05.000Z"
+        updatedAt: ""
+      - title: Table Convert Online
+        url: https://tableconvert.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-30T06:10:06.000Z"
+        updatedAt: ""
+      - title: 在线yaml转properties-在线properties转yaml-ToYaml.com
+        url: https://www.toyaml.com/index.html
+        tags: []
+        desc: ""
+        addedAt: "2019-06-13T05:43:43.000Z"
+        updatedAt: ""
+      - title: Alt - C
+        url: https://altcopy.net/#download
+        tags: []
+        desc: ""
+        addedAt: "2019-07-12T09:31:41.000Z"
+        updatedAt: ""
+      - title: 片段 - 万物皆片段。
+        url: https://pianduan.fun/
+        tags: []
+        desc: ""
+        addedAt: "2019-08-02T12:39:23.000Z"
+        updatedAt: ""
+      - title: How to install Rancher on CentOS 7 | LinuxHelp Tutorials
+        url: https://www.linuxhelp.com/how-to-install-rancher-on-centos-7
+        tags: []
+        desc: ""
+        addedAt: "2019-08-21T12:06:54.000Z"
+        updatedAt: ""
+      - title: Online FlowChart & Diagrams Editor - Mermaid Live Editor
+        url: >-
+          https://mermaidjs.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcbkFbQ2hyaXN0bWFzXSAtLT58R2V0IG1vbmV5fCBCKEdvIHNob3BwaW5nKVxuQiAtLT4gQ3tMZXQgbWUgdGhpbmt9XG5DIC0tPnxPbmV8IERbTGFwdG9wXVxuQyAtLT58VHdvfCBFW2lQaG9uZV1cbkMgLS0-fFRocmVlfCBGW2ZhOmZhLWNhciBDYXJdXG4iLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9fQ
+        tags: []
+        desc: ""
+        addedAt: "2019-09-02T09:52:19.000Z"
+        updatedAt: ""
+      - title: Regexper-正则表达式解析工具
+        url: https://regexper.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-09-16T07:25:28.000Z"
+        updatedAt: ""
+      - title: 搭建教程 ☕ | Febs
+        url: https://shiro.mrbird.cc/tutorial.html
+        tags: []
+        desc: ""
+        addedAt: "2019-09-21T18:02:18.000Z"
+        updatedAt: ""
+      - title: 傅里叶变换交互式入门
+        url: http://www.jezzamon.com/fourier/zh-cn.html
+        tags: []
+        desc: ""
+        addedAt: "2019-10-08T02:27:05.000Z"
+        updatedAt: ""
+      - title: GoAccess - Get Started
+        url: https://goaccess.io/get-started
+        tags: []
+        desc: ""
+        addedAt: "2019-10-08T02:27:16.000Z"
+        updatedAt: ""
+      - title: "PiNAS - the Raspberry Pi NAS : 20 Steps (with Pictures) - Instructables"
+        url: https://www.instructables.com/id/PiNAS-the-Raspberry-Pi-NAS/
+        tags: []
+        desc: ""
+        addedAt: "2020-02-13T03:51:20.000Z"
+        updatedAt: ""
+      - title: SVL APK Latest - Your Search For Mod Apk's Ends Here!
+        url: https://svlapk.com/
+        tags: []
+        desc: ""
+        addedAt: "2020-02-26T07:17:31.000Z"
+        updatedAt: ""
+      - title: GetJar - Download Free Apps, Games and Themes APK
+        url: https://www.getjar.com/
+        tags: []
+        desc: ""
+        addedAt: "2020-02-26T07:23:34.000Z"
+        updatedAt: ""
+      - title: Run GitLab Runner in a container | GitLab
+        url: https://docs.gitlab.com/runner/install/docker.html
+        tags: []
+        desc: ""
+        addedAt: "2020-05-09T15:13:48.000Z"
+        updatedAt: ""
+      - title: App news and reviews, best software downloads and discovery - Softonic
+        url: https://en.softonic.com/
+        tags: []
+        desc: ""
+        addedAt: "2020-09-04T05:26:49.000Z"
+        updatedAt: ""
+      - title: Hoppscotch - Open source API development ecosystem
+        url: https://hoppscotch.io/cn/
+        tags: []
+        desc: ""
+        addedAt: "2022-07-14T05:30:23.000Z"
+        updatedAt: ""
+      - title: 新标签页
+        url: https://wai.shaiwang.life/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-16T04:54:26.000Z"
+        updatedAt: ""
+      - title: paint-board
+        url: https://songlh.top/paint-board/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-20T12:51:09.000Z"
+        updatedAt: ""
+      - title: Online String to JSON Converter
+        url: https://dadroit.com/string-to-json/
+        tags: []
+        desc: ""
+        addedAt: "2024-09-25T05:28:28.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 开发机环境
+    items:
+      - title: frps dashboard
+        url: http://192.168.100.16:37252/static/#/proxies/tcp
+        tags: []
+        desc: ""
+        addedAt: "2023-08-13T15:44:10.000Z"
+        updatedAt: ""
+      - title: 主页 | AList-我的网盘
+        url: http://192.168.1.13:5244/
+        tags: []
+        desc: ""
+        addedAt: "2023-01-24T12:58:46.000Z"
+        updatedAt: ""
+      - title: "PhotoPrism: Browse Your Life"
+        url: http://192.168.1.13:2342/browse
+        tags: []
+        desc: ""
+        addedAt: "2023-01-24T13:21:06.000Z"
+        updatedAt: ""
+      - title: EasySwoole-WebSocket在线测试工具
+        url: http://www.easyswoole.com/wstool.html
+        tags: []
+        desc: ""
+        addedAt: "2021-05-10T07:05:46.000Z"
+        updatedAt: ""
+      - title: Projects - WakaTime
+        url: https://wakatime.com/projects
+        tags: []
+        desc: ""
+        addedAt: "2021-09-10T10:17:17.000Z"
+        updatedAt: ""
+      - title: https://whatismyipaddress.com/
+        url: https://whatismyipaddress.com/
+        tags: []
+        desc: ""
+        addedAt: "2020-07-30T10:50:01.000Z"
+        updatedAt: ""
+      - title: Learn to become a modern backend developer
+        url: https://roadmap.sh/backend
+        tags: []
+        desc: ""
+        addedAt: "2021-01-29T01:59:28.000Z"
+        updatedAt: ""
+      - title: 首页-书签地球-中国首家浏览器书签共享平台
+        url: https://www.bookmarkearth.com/
+        tags: []
+        desc: ""
+        addedAt: "2021-03-12T06:35:43.000Z"
+        updatedAt: ""
+      - title: ZINCRBY | Redis
+        url: https://redis.io/commands/
+        tags: []
+        desc: ""
+        addedAt: "2022-10-18T03:15:41.000Z"
+        updatedAt: ""
+      - title: 宝塔Linux面板
+        url: http://192.168.1.13:14510/
+        tags: []
+        desc: ""
+        addedAt: "2023-03-08T09:41:51.000Z"
+        updatedAt: ""
+      - title: 主页 | AList-remote
+        url: http://192.168.100.16:37254/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-13T16:00:18.000Z"
+        updatedAt: ""
+      - title: PhotoPrism-remote
+        url: http://192.168.100.16:37255/browse
+        tags: []
+        desc: ""
+        addedAt: "2023-08-13T16:11:13.000Z"
+        updatedAt: ""
+      - title: Gogs-管理后台
+        url: http://192.168.100.16:37256/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-14T05:40:59.000Z"
+        updatedAt: ""
+      - title: chrome://net-internals/#dns
+        url: chrome://net-internals/#dns
+        tags: []
+        desc: ""
+        addedAt: "2023-12-06T06:42:06.000Z"
+        updatedAt: ""
+      - title: 设备 - ☕️ CAT
+        url: http://127.0.0.1:8000/devices
+        tags: []
+        desc: ""
+        addedAt: "2024-02-06T02:57:36.000Z"
+        updatedAt: ""
+      - title: 使用 Docker Compose 快速部署 Alist 和 Aria2 Pro
+        url: https://atlassc.net/2022/08/03/alist-aria2-pro-docker-compose-cn
+        tags: []
+        desc: ""
+        addedAt: "2024-04-03T16:55:24.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 旁路由
+    items:
+      - title: 从听说到上手，人人都能看懂的旁路由入门指南 - 少数派
+        url: https://sspai.com/post/59708
+        tags: []
+        desc: ""
+        addedAt: "2025-05-25T13:28:07.000Z"
+        updatedAt: ""
+  - id: ""
+    name: NAS
+    items:
+      - title: NAS装机指南 篇一：手把手教你，从零开始DIY一台NAS！硬核全流程装机指导（上）_NAS存储_什么值得买
+        url: https://post.smzdm.com/p/a3d2ex8r/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-02T15:18:42.000Z"
+        updatedAt: ""
+      - title: QNAP-smartUrl
+        url: https://qlinkto.cn/QNAP180129
+        tags: []
+        desc: ""
+        addedAt: "2024-06-25T09:31:29.000Z"
+        updatedAt: ""
+      - title: myQNAPcloud
+        url: https://www.myqnapcloud.com/smarturl/device_not_found?code=1020027&device_name=NAS180129
+        tags: []
+        desc: ""
+        addedAt: "2024-06-25T09:04:48.000Z"
+        updatedAt: ""
+      - title: 威联通第三方软件源 ——Myqnap.org 附 Apache83 分享 - 知乎
+        url: https://zhuanlan.zhihu.com/p/678190480
+        tags: []
+        desc: ""
+        addedAt: "2024-07-09T01:08:24.000Z"
+        updatedAt: ""
+      - title: MusicEnc-Search MP3 song lyrics！
+        url: https://www.musicenc.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-08-18T15:41:17.000Z"
+        updatedAt: ""
+      - title: Nas服务地址
+        url: http://139.224.250.198:8082//share/sev5CqTYEQ9G
+        tags: []
+        desc: ""
+        addedAt: "2025-03-06T17:44:55.000Z"
+        updatedAt: ""
+      - title: slider.kz - Just another music searcher >)
+        url: https://hayqbhgr.slider.kz/
+        tags: []
+        desc: ""
+        addedAt: "2024-08-18T15:41:25.000Z"
+        updatedAt: ""
+      - title: 主页 | AList
+        url: http://192.168.1.46:5244/
+        tags: []
+        desc: ""
+        addedAt: "2025-01-31T17:18:27.000Z"
+        updatedAt: ""
+      - title: 钛盘 - 仓库-临时传输文件
+        url: https://www.tmp.link/?tmpui_page=/app&listview=workspace
+        tags: []
+        desc: ""
+        addedAt: "2025-04-19T19:32:31.000Z"
+        updatedAt: ""
+      - title: BookLore
+        url: http://139.224.250.198:6060/dashboard
+        tags: []
+        desc: ""
+        addedAt: "2025-07-05T16:55:52.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 图书网站
+    items:
+      - title: Z-library Project - eBook Library Z. Download free Books
+        url: https://z-library.sk/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:07:09.000Z"
+        updatedAt: ""
+      - title: Z-Access | Z-Library
+        url: https://zh.z-lib.gs/z-access#useful_link_tab
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:08:50.000Z"
+        updatedAt: ""
+      - title: Library Genesis
+        url: https://libgen.is/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:09:07.000Z"
+        updatedAt: ""
+      - title: Library Genesis
+        url: https://libgen.rs/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:09:18.000Z"
+        updatedAt: ""
+      - title: 安娜的档案
+        url: https://zh.annas-archive.org/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:09:33.000Z"
+        updatedAt: ""
+      - title: PDF Drive - Search and download PDF files for free.
+        url: https://www.pdfdrive.com/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:10:43.000Z"
+        updatedAt: ""
+      - title: 书格
+        url: https://www.shuge.org/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:10:56.000Z"
+        updatedAt: ""
+      - title: MOBI轉EPUB轉換器。在线自由 — Convertio
+        url: https://convertio.co/zh/mobi-epub/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-09T13:11:04.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 阿里云服务器
+    items:
+      - title: frps dashboard
+        url: http://139.224.250.198:8901/static/#/proxies/tcp
+        tags: []
+        desc: ""
+        addedAt: "2025-02-11T16:01:45.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 华为云服务器
+    items:
+      - title: Cloudreve-关闭
+        url: http://121.37.189.154:5212/login
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T05:54:28.000Z"
+        updatedAt: ""
+      - title: Nginx Proxy Manager
+        url: http://121.37.189.154:81/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T06:32:47.000Z"
+        updatedAt: ""
+      - title: 安全组-控制台
+        url: >-
+          https://console.huaweicloud.com/vpc/?agencyId=ec29b6bc335c47288c6d745cf4a9af31&locale=zh-cn&region=cn-east-3#/vpc/secGroups/SGDetail/ingress?instanceId=c42ebc02-00ee-4145-829c-7247e95bf512
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T07:00:05.000Z"
+        updatedAt: ""
+      - title: 文件 - Nextcloud
+        url: http://121.37.189.154:8989/apps/files/files
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T07:54:58.000Z"
+        updatedAt: ""
+      - title: "PhotoPrism: Browse Your Life"
+        url: http://121.37.189.154:8942/browse
+        tags: []
+        desc: ""
+        addedAt: "2024-04-14T10:00:38.000Z"
+        updatedAt: ""
+      - title: lin's blog -
+        url: http://121.37.189.154:8080/blogOfLin/
+        tags: []
+        desc: ""
+        addedAt: "2024-05-31T15:20:09.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 静态博客
+    items:
+      - title: 博客生成静态站点工具 Top 20-腾讯云开发者社区-腾讯云
+        url: https://cloud.tencent.com/developer/article/2237819
+        tags: []
+        desc: ""
+        addedAt: "2024-02-27T12:02:30.000Z"
+        updatedAt: ""
+      - title: "vercel/next.js: The React Framework"
+        url: https://github.com/vercel/next.js
+        tags: []
+        desc: ""
+        addedAt: "2024-02-27T12:03:07.000Z"
+        updatedAt: ""
+      - title: "Learn Next.js: Getting Started | Next.js"
+        url: https://nextjs.org/learn/dashboard-app/getting-started
+        tags: []
+        desc: ""
+        addedAt: "2024-02-27T12:03:13.000Z"
+        updatedAt: ""
+      - title: "jekyll/jekyll: :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby"
+        url: https://github.com/jekyll/jekyll
+        tags: []
+        desc: ""
+        addedAt: "2024-02-27T12:05:27.000Z"
+        updatedAt: ""
+      - title: "hexojs/hexo: A fast, simple & powerful blog framework, powered by Node.js."
+        url: https://github.com/hexojs/hexo
+        tags: []
+        desc: ""
+        addedAt: "2024-02-27T12:06:20.000Z"
+        updatedAt: ""
+      - title: Ubuntu 环境下基于 Hexo 搭建个人博客 | Netting Sisyphus
+        url: https://nettingsisyphus.tech/2020/11/08/using-hexo/
+        tags: []
+        desc: ""
+        addedAt: "2024-03-12T09:57:20.000Z"
+        updatedAt: ""
+      - title: 脚本实现docker上的hexo自动部署 - 虫兑变的博客
+        url: https://kkkkkong.github.io/posts/61507.html
+        tags: []
+        desc: ""
+        addedAt: "2024-03-26T14:48:00.000Z"
+        updatedAt: ""
+      - title: Site title -
+        url: http://127.0.0.1:10086/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-10T05:06:46.000Z"
+        updatedAt: ""
+  - id: ""
+    name: docker相关
+    items:
+      - title: 第十九期 Docker x Resilio Sync 手机照片备份到 NAS 的理想方式 | TVTV.FUN
+        url: https://tvtv.fun/pc-to-nas/19th.html
+        tags: []
+        desc: ""
+        addedAt: "2022-01-06T05:43:46.000Z"
+        updatedAt: ""
+      - title: jellyfin/jellyfin - Docker Image | Docker Hub
+        url: https://hub.docker.com/r/jellyfin/jellyfin
+        tags: []
+        desc: ""
+        addedAt: "2022-01-13T02:01:42.000Z"
+        updatedAt: ""
+      - title: 使用docker搭建nextcloud私有云盘 | 梅朝辉的博客
+        url: >-
+          https://hellogitlab.com/CI/docker/nextcloud_in_docker.html#_1-docker%E5%9B%BD%E5%86%85%E9%95%9C%E5%83%8F%E9%85%8D%E7%BD%AE
+        tags: []
+        desc: ""
+        addedAt: "2022-01-28T02:36:14.000Z"
+        updatedAt: ""
+      - title: 使用docker-compose搭建nextcloud+Nginx+MySQL+Redis | Case of Xeon
+        url: >-
+          https://hexo.chensmallx.top/2021/04/08/nextcloud-on-docker/#%E7%A8%8D%E5%BE%AE%E5%B8%A6%E8%BF%87%E4%B8%80%E4%B8%8B%E5%AE%89%E8%A3%85docker%E7%9A%84%E6%96%B9%E6%B3%95
+        tags: []
+        desc: ""
+        addedAt: "2022-01-28T02:36:29.000Z"
+        updatedAt: ""
+      - title: Run Bitwarden Password Manager in Docker Container | ComputingForGeeks
+        url: https://computingforgeeks.com/running-bitwarden-password-manager-using-docker-container/
+        tags: []
+        desc: ""
+        addedAt: "2022-04-16T16:47:24.000Z"
+        updatedAt: ""
+      - title: DockOne.io
+        url: http://dockone.io/
+        tags: []
+        desc: ""
+        addedAt: "2022-05-18T16:49:46.000Z"
+        updatedAt: ""
+      - title: 使用docker快速部署SSR - 芒果爱吃胡萝卜
+        url: http://blog.mangolovecarrot.net/2022/04/02/386
+        tags: []
+        desc: ""
+        addedAt: "2022-06-10T10:15:23.000Z"
+        updatedAt: ""
+      - title: Kubernetes 文档 - Kubernetes
+        url: https://kubernetes.io/zh/docs/home/
+        tags: []
+        desc: ""
+        addedAt: "2019-08-02T13:26:41.000Z"
+        updatedAt: ""
+      - title: A Docker Tutorial for Beginners
+        url: https://docker-curriculum.com/#multi-container-environments
+        tags: []
+        desc: ""
+        addedAt: "2019-08-29T01:46:08.000Z"
+        updatedAt: ""
+      - title: 使用 Docker 搭建 Nexus3 - 知乎
+        url: https://zhuanlan.zhihu.com/p/529374999
+        tags: []
+        desc: ""
+        addedAt: "2023-06-05T02:14:51.000Z"
+        updatedAt: ""
+      - title: 在Docker 中运行 OpenWrt 旁路网关 | 美丽应用
+        url: https://mlapp.cn/376.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T09:18:48.000Z"
+        updatedAt: ""
+      - title: Docker | 笔记
+        url: https://note.dolyw.com/docker/#%E9%A1%B9%E7%9B%AE%E7%9B%AE%E5%BD%95
+        tags: []
+        desc: ""
+        addedAt: "2023-02-24T06:14:43.000Z"
+        updatedAt: ""
+  - id: ""
+    name: mac相关
+    items:
+      - title: Alfred Workflows - 超赞合集 awesome list chinese
+        url: https://asmcn.icopy.site/awesome/awesome-alfred-workflows/
+        tags: []
+        desc: ""
+        addedAt: "2021-08-11T10:17:59.000Z"
+        updatedAt: ""
+      - title: Alfred workflow 开发指南
+        url: https://www.myg0u.com/python/2015/05/23/tutorial-alfred-workflow.html
+        tags: []
+        desc: ""
+        addedAt: "2021-08-19T02:57:03.000Z"
+        updatedAt: ""
+      - title: 如何配置一个高效的 Mac 工作环境 - 阅读 - 掘金
+        url: https://juejin.im/entry/561af455e4b01d9363f26235
+        tags: []
+        desc: ""
+        addedAt: "2019-01-16T08:03:24.000Z"
+        updatedAt: ""
+      - title: Dash for macOS - API Documentation Browser, Snippet Manager - Kapeli
+        url: https://kapeli.com/dash
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:20:44.000Z"
+        updatedAt: ""
+      - title: folivora.ai - Great Tools for your Mac!
+        url: https://folivora.ai/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:39:23.000Z"
+        updatedAt: ""
+      - title: Mac版 Sublime Text 4 Build 4147 中文破解版-绿软部落
+        url: https://www.ludown.com/2487.html?corderby=comment_like&only_author=1
+        tags: []
+        desc: ""
+        addedAt: "2023-02-23T13:44:50.000Z"
+        updatedAt: ""
+      - title: Awesome Mac 应用分享推荐
+        url: https://wangchujiang.com/awesome-mac/README-zh.html
+        tags: []
+        desc: ""
+        addedAt: "2023-04-12T11:33:08.000Z"
+        updatedAt: ""
+      - title: 精品Mac应用分享推荐 - Awesome Mac
+        url: https://wangchujiang.com/awesome-mac/index.zh.html
+        tags: []
+        desc: ""
+        addedAt: "2019-07-06T09:45:04.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 折腾系统系列
+    items:
+      - title: ALL IN ONE最佳实践方案分享(从硬件到软件全覆盖）_软件开发随心记的博客-CSDN博客
+        url: https://blog.csdn.net/vipshop_fin_dev/article/details/126324672
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T14:53:03.000Z"
+        updatedAt: ""
+      - title: Ubuntu如何开机自动挂载NAS磁盘 - liu-huan - 博客园
+        url: https://www.cnblogs.com/huanliu/p/17232249.html
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T16:22:12.000Z"
+        updatedAt: ""
+      - title: 专为折腾而生！老旧电脑安装PVE虚拟机保姆教程_Stark-C的博客-CSDN博客
+        url: https://blog.csdn.net/qq_63499861/article/details/127166987
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T16:23:15.000Z"
+        updatedAt: ""
+      - title: 给闲置笔记本装上了ProxmoxVE(PVE) - 零玖博客
+        url: https://vv1234.cn/archives/782.html
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T16:23:29.000Z"
+        updatedAt: ""
+      - title: Download Proxmox software, datasheets, agreements
+        url: https://www.proxmox.com/en/downloads
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T16:30:54.000Z"
+        updatedAt: ""
+      - title: 在docker(linux)中安装openwrt作为旁路由 – Rainy的小站
+        url: https://luoyuer.com/archives/docker-linux-openwrt.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T09:12:59.000Z"
+        updatedAt: ""
+      - title: Ubuntu关闭无用服务_51CTO博客_ubuntu 重启网络服务
+        url: https://blog.51cto.com/u_15012132/6291042
+        tags: []
+        desc: ""
+        addedAt: "2023-08-16T05:19:33.000Z"
+        updatedAt: ""
+      - title: Docker中OpenWrt旁路由安装教程 - 张恒的网络日志
+        url: http://blog.gavinzh.com/2022/03/28/Docker-OpenWrt-Side-Route-Installation-Tutorial/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-15T15:27:48.000Z"
+        updatedAt: ""
+      - title: docker + openwrt 配置旁路由 - 知乎
+        url: https://zhuanlan.zhihu.com/p/337746743
+        tags: []
+        desc: ""
+        addedAt: "2023-08-15T15:27:53.000Z"
+        updatedAt: ""
+      - title: 在Docker下部署OpenWrt旁路由快速指南 | 喵の史
+        url: https://www.ilovn.com/2023/02/23/deploy-openwrt-with-docker/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-20T10:33:22.000Z"
+        updatedAt: ""
+      - title: logind.conf 中文手册 [金步国]
+        url: https://www.jinbuguo.com/systemd/logind.conf.html
+        tags: []
+        desc: ""
+        addedAt: "2023-08-22T13:31:05.000Z"
+        updatedAt: ""
+      - title: centos 6远程ssh登录和本地login(tty)登录 密码错误N次 锁定登录_ssh可以登录 显示器tty无法登录_GeekXuShuo的博客-CSDN博客
+        url: https://blog.csdn.net/qq_25934401/article/details/102589265
+        tags: []
+        desc: ""
+        addedAt: "2023-09-06T06:24:58.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 公共服务
+    items:
+      - title: 国家税务总局上海市电子税务局
+        url: https://etax.shanghai.chinatax.gov.cn/wszx-web/bszm/apps/views/personPage/personPage.html#/change
+        tags: []
+        desc: ""
+        addedAt: "2021-02-25T02:28:45.000Z"
+        updatedAt: ""
+      - title: 中国学位与教育文凭认证
+        url: https://www.chinadegrees.cn/cqva/personal/index.html?_r=0.302533562010332
+        tags: []
+        desc: ""
+        addedAt: "2020-05-08T06:33:41.000Z"
+        updatedAt: ""
+      - title: 公共服务平台-积分管理
+        url: http://jzzjf.rsj.sh.gov.cn/jzzjf/loginAfter
+        tags: []
+        desc: ""
+        addedAt: "2022-01-19T03:48:51.000Z"
+        updatedAt: ""
+      - title: 上海住房公积金网
+        url: http://www.shgjj.com/html/xxgk/qtgz/ywznsy/ywzntq/94227.html
+        tags: []
+        desc: ""
+        addedAt: "2020-01-15T08:14:33.000Z"
+        updatedAt: ""
+      - title: 公共服务平台
+        url: http://ggfw.rsj.sh.gov.cn/wsbs.html
+        tags: []
+        desc: ""
+        addedAt: "2020-09-23T02:01:11.000Z"
+        updatedAt: ""
+      - title: 中国计算机技术职业资格网
+        url: https://www.ruankao.org.cn/
+        tags: []
+        desc: ""
+        addedAt: "2023-06-07T03:18:16.000Z"
+        updatedAt: ""
+      - title: 报名选择
+        url: https://shrxbm.edu.sh.gov.cn/main!toSignUpStartAuth.do
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T04:36:37.000Z"
+        updatedAt: ""
+      - title: 报名信息查询
+        url: https://shrxbm.edu.sh.gov.cn/noticeInfo!toNoticeInfo.do?rylb=psch&zjhm=37152520180129234X
+        tags: []
+        desc: ""
+        addedAt: "2024-05-16T08:12:03.000Z"
+        updatedAt: ""
+  - id: ""
+    name: github
+    items:
+      - title: lin's blog home
+        url: https://veysky.github.io/blogOfLin/
+        tags: []
+        desc: ""
+        addedAt: "2020-09-01T06:38:27.000Z"
+        updatedAt: ""
+      - title: "skwp/dotfiles: YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen"
+        url: https://github.com/skwp/dotfiles
+        tags: []
+        desc: ""
+        addedAt: "2019-09-28T08:11:54.000Z"
+        updatedAt: ""
+      - title: GitHub Pages | Hexo
+        url: https://hexo.io/docs/github-pages
+        tags: []
+        desc: ""
+        addedAt: "2020-08-17T13:57:24.000Z"
+        updatedAt: ""
+      - title: "wangyiwy/oktools: 在线工具 OKTools 项目源码 https://oktools.net"
+        url: https://github.com/wangyiwy/oktools
+        tags: []
+        desc: ""
+        addedAt: "2023-01-28T13:49:37.000Z"
+        updatedAt: ""
+      - title: GitHub does dotfiles - dotfiles.github.io
+        url: https://dotfiles.github.io/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-04T06:58:29.000Z"
+        updatedAt: ""
+      - title: "KubeOperator/KubeOperator: KubeOperator 是一个开源项目，通过 Web UI 在 VMware、OpenStack、物理机上一键部署和管理生产级别的 Kubernetes 集群。"
+        url: https://github.com/KubeOperator/KubeOperator
+        tags: []
+        desc: ""
+        addedAt: "2019-11-08T01:36:08.000Z"
+        updatedAt: ""
+      - title: "getgridea/gridea: ✍️一个静态博客写作客户端 (A static blog writing client)"
+        url: https://github.com/getgridea/gridea
+        tags: []
+        desc: ""
+        addedAt: "2019-04-25T03:25:43.000Z"
+        updatedAt: ""
+      - title: buildkit/experimental.md at master · moby/buildkit
+        url: https://github.com/moby/buildkit/blob/master/frontend/dockerfile/docs/experimental.md
+        tags: []
+        desc: ""
+        addedAt: "2020-05-22T08:08:36.000Z"
+        updatedAt: ""
+      - title: "mohism-framework/cli-wrapper: Mohism cli-wrapper 更简单的开发你的命令行工具， 然后以插件的方式共享给你的朋友。"
+        url: https://github.com/mohism-framework/cli-wrapper
+        tags: []
+        desc: ""
+        addedAt: "2019-11-08T01:36:03.000Z"
+        updatedAt: ""
+      - title: "Nick233333/phper-linux-gitbook: 💡PHPer 必知必会的 Linux 命令"
+        url: https://github.com/Nick233333/phper-linux-gitbook
+        tags: []
+        desc: ""
+        addedAt: "2019-11-05T08:12:03.000Z"
+        updatedAt: ""
+      - title: "timqian/chinese-independent-blogs: 中文独立博客列表"
+        url: https://github.com/timqian/chinese-independent-blogs
+        tags: []
+        desc: ""
+        addedAt: "2019-10-29T10:11:28.000Z"
+        updatedAt: ""
+      - title: "Louiszhai/tool: 开发效率提升：Mac生产力工具链推荐"
+        url: https://github.com/Louiszhai/tool
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:26:18.000Z"
+        updatedAt: ""
+      - title: "zenuo/gogo: 「勾勾」是一个搜索工具，搜索结果基于谷歌，致力于「安全和简洁」的搜索体验。"
+        url: https://github.com/zenuo/gogo
+        tags: []
+        desc: ""
+        addedAt: "2019-05-13T01:25:55.000Z"
+        updatedAt: ""
+      - title: "scscms/scscmsMusic: 这是一个chrome扩展程序的音乐播放器，方便在没有安装音乐播放器时使用chrome浏览器听歌。可以建立播放列表，导入的歌曲可以存储，并支持播放远程音乐。"
+        url: https://github.com/scscms/scscmsMusic
+        tags: []
+        desc: ""
+        addedAt: "2019-04-25T03:23:52.000Z"
+        updatedAt: ""
+      - title: "yagiz/Bagel: a little native network debugging tool for iOS"
+        url: https://github.com/yagiz/Bagel
+        tags: []
+        desc: ""
+        addedAt: "2019-04-17T08:46:06.000Z"
+        updatedAt: ""
+      - title: fusesource.github.io/hawtjni/documentation/developer-guide.html#adding-to-maven-build
+        url: http://fusesource.github.io/hawtjni/documentation/developer-guide.html#adding-to-maven-build
+        tags: []
+        desc: ""
+        addedAt: "2019-04-10T15:03:59.000Z"
+        updatedAt: ""
+      - title: "pigigaldi/Pock: Display macOS Dock in Touch Bar"
+        url: https://github.com/pigigaldi/Pock
+        tags: []
+        desc: ""
+        addedAt: "2019-04-10T03:16:20.000Z"
+        updatedAt: ""
+      - title: "yeasy/docker_practice: Learn and understand Docker technologies, with real DevOps practice!"
+        url: https://github.com/yeasy/docker_practice
+        tags: []
+        desc: ""
+        addedAt: "2019-03-13T09:12:18.000Z"
+        updatedAt: ""
+      - title: "emqx/MQTTX: Cross-platform MQTT desktop client"
+        url: https://github.com/emqx/MQTTX
+        tags: []
+        desc: ""
+        addedAt: "2019-11-22T02:04:25.000Z"
+        updatedAt: ""
+      - title: "apemost/vimrc: A simple but powerful vim configuration"
+        url: https://github.com/apemost/vimrc
+        tags: []
+        desc: ""
+        addedAt: "2019-08-29T01:40:54.000Z"
+        updatedAt: ""
+      - title: >-
+          goldendict/goldendict: A feature-rich dictionary lookup program, supporting multiple dictionary formats
+          (StarDict/Babylon/Lingvo/Dictd) and online dictionaries, featuring perfect article rendering with the complete
+          markup, illustrations and other content
+        url: https://github.com/goldendict/goldendict
+        tags: []
+        desc: ""
+        addedAt: "2019-06-13T05:46:34.000Z"
+        updatedAt: ""
+      - title: "Mortennn/Dozer: Hide status bar icons on macOS"
+        url: https://github.com/Mortennn/Dozer
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:36:08.000Z"
+        updatedAt: ""
+      - title: "nystudio107 | Dock Life: Using Docker for All The Things!"
+        url: https://nystudio107.com/blog/dock-life-using-docker-for-all-the-things
+        tags: []
+        desc: ""
+        addedAt: "2021-12-27T10:19:30.000Z"
+        updatedAt: ""
+      - title: 如何同步 Github fork 出来的分支 | Alon's Blog
+        url: https://jinlong.github.io/2015/10/12/syncing-a-fork/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-08T06:13:46.000Z"
+        updatedAt: ""
+      - title: 爬虫工具
+        url: https://github.com/gocolly/colly
+        tags: []
+        desc: ""
+        addedAt: "2019-05-13T01:22:43.000Z"
+        updatedAt: ""
+      - title: 图标库
+        url: https://github.com/Remix-Design/RemixIcon
+        tags: []
+        desc: ""
+        addedAt: "2019-05-13T01:19:20.000Z"
+        updatedAt: ""
+      - title: material-admin/README.zh-CN.md at master · enilu/material-admin
+        url: https://github.com/enilu/material-admin/blob/master/README.zh-CN.md
+        tags: []
+        desc: ""
+        addedAt: "2019-08-29T01:50:07.000Z"
+        updatedAt: ""
+      - title: 推荐12款好用好玩的docker开源项目 生活学习工作全能用的上！
+        url: https://blog.kejilion.pro/dockeapp/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T04:55:47.000Z"
+        updatedAt: ""
+  - id: ""
+    name: vpn
+    items:
+      - title: 泡芙云
+        url: https://paofu.cloud/
+        tags: []
+        desc: ""
+        addedAt: "2023-01-25T05:30:51.000Z"
+        updatedAt: ""
+      - title: Free Air – 自由上网
+        url: https://tr3.freeair888.club/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-06T06:10:54.000Z"
+        updatedAt: ""
+      - title: Adblock Plus filters explained
+        url: https://adblockplus.org/en/filter-cheatsheet
+        tags: []
+        desc: ""
+        addedAt: "2023-05-12T22:29:42.000Z"
+        updatedAt: ""
+  - id: ""
+    name: java学习
+    items:
+      - title: (九)Spring Boot将程序打成可执行jar包,并将配置文件从jar包中分离出来 - 这个名字想了很久 - CSDN博客
+        url: https://blog.csdn.net/qq_34021712/article/details/77541240
+        tags: []
+        desc: ""
+        addedAt: "2019-10-08T06:55:00.000Z"
+        updatedAt: ""
+      - title: Building Your First Spring Boot Web Application - DZone Java
+        url: https://dzone.com/articles/building-your-first-spring-boot-web-application-ex
+        tags: []
+        desc: ""
+        addedAt: "2019-10-11T03:42:12.000Z"
+        updatedAt: ""
+      - title: SpringBoot启动流程解析 - 落日银河 - 博客园
+        url: https://www.cnblogs.com/trgl/p/7353782.html
+        tags: []
+        desc: ""
+        addedAt: "2019-10-17T03:22:37.000Z"
+        updatedAt: ""
+      - title: 服务器性能指标（一）——负载（Load）分析及问题排查-HollisChuang's Blog
+        url: https://www.hollischuang.com/archives/2409
+        tags: []
+        desc: ""
+        addedAt: "2019-12-23T03:49:49.000Z"
+        updatedAt: ""
+      - title: Mybatis中进行批量更新（updateBatch） - 未月廿三 - 博客园
+        url: https://www.cnblogs.com/eternityz/p/12284760.html
+        tags: []
+        desc: ""
+        addedAt: "2022-05-12T08:30:33.000Z"
+        updatedAt: ""
+      - title: "[Google Guava] 3-缓存 | 并发编程网 – ifeve.com"
+        url: http://ifeve.com/google-guava-cachesexplained/
+        tags: []
+        desc: ""
+        addedAt: "2021-09-17T08:17:27.000Z"
+        updatedAt: ""
+      - title: MyBatis源码阅读准备 - 简书
+        url: https://www.jianshu.com/p/e739afb8fe31
+        tags: []
+        desc: ""
+        addedAt: "2022-08-31T09:44:41.000Z"
+        updatedAt: ""
+      - title: mybatis教程 – 小猴子monkey1024的Java教程
+        url: http://www.monkey1024.com/framework/2876
+        tags: []
+        desc: ""
+        addedAt: "2022-09-02T02:58:42.000Z"
+        updatedAt: ""
+      - title: 主页 | Java程序员进阶之路
+        url: https://tobebetterjavaer.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-01-28T04:57:43.000Z"
+        updatedAt: ""
+      - title: Common Application Properties
+        url: https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html
+        tags: []
+        desc: ""
+        addedAt: "2021-12-09T00:54:56.000Z"
+        updatedAt: ""
+      - title: 2.2-新集合类型 · Java 开源项目中文文档 · 看云
+        url: https://www.kancloud.cn/wizardforcel/java-opensource-doc/112623
+        tags: []
+        desc: ""
+        addedAt: "2019-09-30T03:21:59.000Z"
+        updatedAt: ""
+      - title: Vavr User Guide
+        url: https://www.vavr.io/vavr-docs/
+        tags: []
+        desc: ""
+        addedAt: "2020-09-08T02:31:53.000Z"
+        updatedAt: ""
+      - title: On Java 8-book
+        url: https://lingcoder.github.io/OnJava8/#/
+        tags: []
+        desc: ""
+        addedAt: "2021-01-28T01:55:26.000Z"
+        updatedAt: ""
+      - title: 技术分享-各种VIP论坛
+        url: https://www.gezhong.vip/forum-3.htm
+        tags: []
+        desc: ""
+        addedAt: "2021-02-08T02:14:40.000Z"
+        updatedAt: ""
+      - title: Index of /jdk/linux/
+        url: http://mirror.cnop.net/jdk/linux/
+        tags: []
+        desc: ""
+        addedAt: "2020-07-31T10:28:50.000Z"
+        updatedAt: ""
+      - title: Java online Debug
+        url: https://www.learnjavaonline.org/
+        tags: []
+        desc: ""
+        addedAt: "2019-02-27T03:35:30.000Z"
+        updatedAt: ""
+      - title: (5条消息) 史上最全设计模式导学目录（完整版）_刘伟技术博客-CSDN博客
+        url: https://blog.csdn.net/lovelion/article/details/17517213
+        tags: []
+        desc: ""
+        addedAt: "2020-10-30T03:47:46.000Z"
+        updatedAt: ""
+      - title: Speed up your java application Docker images build with BuildKit!
+        url: https://aboullaite.me/speed-up-your-java-application-images-build-with-buildkit/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-22T08:08:15.000Z"
+        updatedAt: ""
+      - title: Spring Boot 常用模板引擎 Thymeleaf | K-空间
+        url: http://www.keyllo.com/2019/05/31/Spring-Boot-%E5%B8%B8%E7%94%A8%E6%A8%A1%E6%9D%BF%E5%BC%95%E6%93%8E-Thymeleaf/
+        tags: []
+        desc: ""
+        addedAt: "2019-10-08T03:13:59.000Z"
+        updatedAt: ""
+      - title: spring-boot-assembly | Spring Boot项目使用maven-assembly-plugin根据不同环境打包成tar.gz或者zip
+        url: https://geekidea.io/spring-boot-assembly/
+        tags: []
+        desc: ""
+        addedAt: "2019-09-27T07:56:09.000Z"
+        updatedAt: ""
+      - title: Java Service Wrapper - Download Java Service Wrapper
+        url: https://wrapper.tanukisoftware.com/doc/english/download.jsp
+        tags: []
+        desc: ""
+        addedAt: "2019-09-18T06:53:03.000Z"
+        updatedAt: ""
+      - title: 前言 · 学习java设计模式 · 看云
+        url: https://www.kancloud.cn/digest/java-designer-patten/163173
+        tags: []
+        desc: ""
+        addedAt: "2023-01-30T07:58:05.000Z"
+        updatedAt: ""
+      - title: 深入理解java反射原理 - 等你归去来 - 博客园
+        url: https://www.cnblogs.com/yougewe/p/10125073.html
+        tags: []
+        desc: ""
+        addedAt: "2023-01-30T09:04:37.000Z"
+        updatedAt: ""
+      - title: 剑指 Offer（第 2 版） - 力扣（LeetCode）
+        url: https://leetcode.cn/problem-list/xb9nqhhg/
+        tags: []
+        desc: ""
+        addedAt: "2023-01-31T10:12:34.000Z"
+        updatedAt: ""
+      - title: 面渣逆袭必看，面试题八股文
+        url: https://tobebetterjavaer.com/sidebar/sanfene/nixi.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-02T04:06:27.000Z"
+        updatedAt: ""
+      - title: 首页 - 廖雪峰的官方网站
+        url: https://www.liaoxuefeng.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-06T06:49:01.000Z"
+        updatedAt: ""
+      - title: 美团技术团队
+        url: https://tech.meituan.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-08T03:55:41.000Z"
+        updatedAt: ""
+      - title: 从ReentrantLock的实现看AQS的原理及应用 - 美团技术团队
+        url: https://tech.meituan.com/2019/12/05/aqs-theory-and-apply.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-08T06:07:16.000Z"
+        updatedAt: ""
+      - title: 将近2万字的 Dubbo 原理解析，彻底搞懂 dubbo （上篇） - 掘金
+        url: https://juejin.cn/post/6967265647076048926
+        tags: []
+        desc: ""
+        addedAt: "2023-02-08T06:13:22.000Z"
+        updatedAt: ""
+      - title: 3. 模拟 CAS 算法_哔哩哔哩_bilibili
+        url: https://www.bilibili.com/video/av59548640/?p=3&spm_id_from=pageDriver
+        tags: []
+        desc: ""
+        addedAt: "2023-02-12T06:52:55.000Z"
+        updatedAt: ""
+      - title: 芋道源码-知识星球
+        url: http://svip.iocoder.cn/Spring-Boot/Interview/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-12T09:59:42.000Z"
+        updatedAt: ""
+      - title: 深入学习MySQL事务：ACID特性的实现原理 - 编程迷思 - 博客园
+        url: https://www.cnblogs.com/kismetv/p/10331633.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-18T12:07:27.000Z"
+        updatedAt: ""
+      - title: Java实现将文件或者文件夹压缩成zip - zeng1994 - 博客园
+        url: https://www.cnblogs.com/zeng1994/p/7862288.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-24T06:33:43.000Z"
+        updatedAt: ""
+      - title: Redis 数据结构 | 小林coding
+        url: https://xiaolincoding.com/redis/data_struct/data_struct.html#sds-%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1
+        tags: []
+        desc: ""
+        addedAt: "2023-03-01T02:47:20.000Z"
+        updatedAt: ""
+      - title: redix源码分析
+        url: http://svip.iocoder.cn/Redis/build-debugging-environment-6-x/
+        tags: []
+        desc: ""
+        addedAt: "2023-03-01T12:46:20.000Z"
+        updatedAt: ""
+      - title: 优质文章精选集 | Java程序员进阶之路
+        url: https://tobebetterjavaer.com/download/nicearticle.html#%E5%BE%85%E6%94%B6%E5%BD%95%E6%96%87%E7%AB%A0
+        tags: []
+        desc: ""
+        addedAt: "2023-03-07T13:03:46.000Z"
+        updatedAt: ""
+      - title: 缓存和数据库一致性问题，看这篇就够了 | Kaito's Blog
+        url: http://kaito-kidd.com/2021/09/08/how-to-keep-cache-and-consistency-of-db/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-12T05:54:23.000Z"
+        updatedAt: ""
+      - title: (1 封私信 / 35 条消息) 设计模式有何不妥，所谓的荼毒体现在哪？ - 知乎
+        url: https://www.zhihu.com/question/23757237
+        tags: []
+        desc: ""
+        addedAt: "2023-05-05T03:39:00.000Z"
+        updatedAt: ""
+      - title: Dapper，大规模分布式系统的跟踪系统 by bigbully
+        url: https://bigbully.github.io/Dapper-translation/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-06T05:20:40.000Z"
+        updatedAt: ""
+      - title: 深入浅出，从 ReentrantLock 到 AQS | Java（下）-阿里云开发者社区
+        url: >-
+          https://developer.aliyun.com/article/1083800?spm=a2c6h.12873639.article-detail.36.61e0c8eeXVOLbK&scm=20140722.ID_community@@article@@1083800._.ID_community@@article@@1083800-OR_rec-V_1-RL_community@@article@@616638
+        tags: []
+        desc: ""
+        addedAt: "2023-05-11T07:47:35.000Z"
+        updatedAt: ""
+      - title: petterp_社区达人页_阿里云开发者社区
+        url: https://developer.aliyun.com/profile/expert/ju222xqsehut4
+        tags: []
+        desc: ""
+        addedAt: "2023-05-11T07:48:39.000Z"
+        updatedAt: ""
+      - title: (9条消息) WSL2 + Docker + xfce4安装及使用_docker xfce_笔上烽烟的博客-CSDN博客
+        url: https://blog.csdn.net/qq_38856939/article/details/116528514
+        tags: []
+        desc: ""
+        addedAt: "2023-05-25T00:57:59.000Z"
+        updatedAt: ""
+      - title: 分布式任务调度平台XXL-JOB
+        url: https://www.xuxueli.com/xxl-job/#%E4%BA%8C%E3%80%81%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8
+        tags: []
+        desc: ""
+        addedAt: "2023-06-07T02:30:34.000Z"
+        updatedAt: ""
+      - title: 多线程异步日志系统，高效、强悍的实现方式：双缓冲！ - 知乎
+        url: https://zhuanlan.zhihu.com/p/427946172
+        tags: []
+        desc: ""
+        addedAt: "2023-07-17T04:45:51.000Z"
+        updatedAt: ""
+      - title: ArcGIS API for JavaScript开发之FeatureLayer_syf丶的博客-CSDN博客
+        url: https://blog.csdn.net/weixin_45752569/article/details/106526281
+        tags: []
+        desc: ""
+        addedAt: "2023-08-03T09:15:42.000Z"
+        updatedAt: ""
+      - title: 真一文搞定 ingress-nginx 的使用-腾讯云开发者社区-腾讯云
+        url: https://cloud.tencent.com/developer/article/1761376
+        tags: []
+        desc: ""
+        addedAt: "2023-08-04T07:32:47.000Z"
+        updatedAt: ""
+      - title: 谁偷了我的1天，JSON格式化时区问题-阿里云开发者社区
+        url: https://developer.aliyun.com/article/1054333
+        tags: []
+        desc: ""
+        addedAt: "2023-08-09T09:41:56.000Z"
+        updatedAt: ""
+      - title: Git——hooks的原理与实战_simple-git-hooks_庄小焱的博客-CSDN博客
+        url: https://blog.csdn.net/weixin_41605937/article/details/120417375
+        tags: []
+        desc: ""
+        addedAt: "2023-08-10T02:46:43.000Z"
+        updatedAt: ""
+      - title: SpringCloud01史上最详细微服务环境搭建+系统架构的演变_微服务架构中还有单体应用吗_天蝎座的程序媛的博客-CSDN博客
+        url: https://blog.csdn.net/m0_62246061/article/details/127910666
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T02:19:29.000Z"
+        updatedAt: ""
+      - title: Spring Cloud中文网-官方文档中文版
+        url: https://www.springcloud.cc/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T02:26:11.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 游戏相关
+    items:
+      - title: Factorio Blueprints
+        url: https://factorioblueprints.tech/
+        tags: []
+        desc: ""
+        addedAt: "2022-09-19T05:08:03.000Z"
+        updatedAt: ""
+      - title: 【星露谷物语】20个超强实用MOD推荐（附资源下载） - 哔哩哔哩
+        url: https://www.bilibili.com/read/cv16922058/
+        tags: []
+        desc: ""
+        addedAt: "2022-08-27T13:43:01.000Z"
+        updatedAt: ""
+      - title: AllGamesAtoZ - Free PC Games, Arcade, Console, Retro and More
+        url: https://allgamesatoz.com/
+        tags: []
+        desc: ""
+        addedAt: "2022-08-12T11:56:02.000Z"
+        updatedAt: ""
+      - title: 四个版本的概念_哔哩哔哩_bilibili
+        url: >-
+          https://www.bilibili.com/video/BV1TN4y1U78q/?p=6&spm_id_from=pageDriver&vd_source=a38690b8f086d46736be07549c7e381c
+        tags: []
+        desc: ""
+        addedAt: "2024-01-12T05:28:47.000Z"
+        updatedAt: ""
+      - title: Nexus mods and community
+        url: https://www.nexusmods.com/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-05T13:41:59.000Z"
+        updatedAt: ""
+      - title: 模组:使用指南/入门 - Stardew Valley Wiki
+        url: >-
+          https://zh.stardewvalleywiki.com/mediawiki/index.php?title=%E6%A8%A1%E7%BB%84:%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/%E5%85%A5%E9%97%A8&variant=zh
+        tags: []
+        desc: ""
+        addedAt: "2025-03-03T15:44:22.000Z"
+        updatedAt: ""
+      - title: Stardew Valley Nexus - Mods and community
+        url: https://www.nexusmods.com/stardewvalley/search?BH=0
+        tags: []
+        desc: ""
+        addedAt: "2025-03-03T15:44:30.000Z"
+        updatedAt: ""
+      - title: Infinity Legacy - Minecraft Modpacks - CurseForge
+        url: https://www.curseforge.com/minecraft/modpacks/infinitylegacy
+        tags: []
+        desc: ""
+        addedAt: "2026-01-09T15:27:01.000Z"
+        updatedAt: ""
+  - id: ""
+    name: vps
+    items:
+      - title: Client Area - Freenom
+        url: https://my.freenom.com/clientarea.php?action=domaindetails&id=1093679927#tab1
+        tags: []
+        desc: ""
+        addedAt: "2020-05-03T19:53:57.000Z"
+        updatedAt: ""
+      - title: freenom免费域名申请及设置域名解析 | 技术拉近你我！
+        url: https://coderschool.cn/2197.html
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T05:33:21.000Z"
+        updatedAt: ""
+      - title: 如何免费打造一个安全稳定超高速的科学上网环境 - Baye - Medium
+        url: >-
+          https://medium.com/@waylybaye/%E5%A6%82%E4%BD%95%E5%85%8D%E8%B4%B9%E6%89%93%E9%80%A0%E4%B8%80%E4%B8%AA%E5%AE%89%E5%85%A8%E7%A8%B3%E5%AE%9A%E8%B6%85%E9%AB%98%E9%80%9F%E7%9A%84%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%8E%AF%E5%A2%83-fee52b7ad2f4
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T06:59:24.000Z"
+        updatedAt: ""
+      - title: V2Ray 一键安装脚本 – 托尼的博客
+        url: https://zhucaidan.xyz/2019/03/90/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T06:59:30.000Z"
+        updatedAt: ""
+      - title: V2Ray一键脚本 - 网络跳越
+        url: https://www.hijk.pw/centos-one-click-install-v2ray/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T06:59:56.000Z"
+        updatedAt: ""
+      - title: LEDE/Openwrt酷软中心的v2ray插件配置方法 - 菜鸟之志
+        url: http://loonlog.com/2020/3/13/lede-openwrt-v2ray-config/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T10:24:59.000Z"
+        updatedAt: ""
+      - title: hot - idope torrent search
+        url: https://idope.se/torrent-list/hot/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-04T11:30:29.000Z"
+        updatedAt: ""
+      - title: Google Cloud Platform
+        url: https://console.cloud.google.com/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-05T10:01:20.000Z"
+        updatedAt: ""
+      - title: Docker安装OpenWRT做旁路由，魔法上网 - 科技玩家
+        url: https://www.kejiwanjia.com/jiaocheng/57242.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T07:38:40.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 接单平台
+    items:
+      - title: 前端开发外包_小程序开发兼职_程序员兼职平台-飞援
+        url: https://www.freetalen.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:34:00.000Z"
+        updatedAt: ""
+      - title: 码市 - 互联网软件外包服务平台
+        url: https://codemart.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:34:43.000Z"
+        updatedAt: ""
+      - title: 项目大厅-开源众包
+        url: https://zb.oschina.net/projects/list.html
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:34:54.000Z"
+        updatedAt: ""
+      - title: 上海猪八戒网-中国领先的企业服务平台
+        url: https://shanghai.zbj.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:35:09.000Z"
+        updatedAt: ""
+      - title: 领先的程序员自由远程工作平台-程序员客栈
+        url: https://www.proginn.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:35:21.000Z"
+        updatedAt: ""
+      - title: 开发邦 - 互联网软件定制开发与软件外包开发服务
+        url: https://www.kaifabang.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:36:01.000Z"
+        updatedAt: ""
+      - title: 兼职程序员_程序员接私活_程序员兼职|外包平台-猿急送
+        url: https://www.yuanjisong.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:36:15.000Z"
+        updatedAt: ""
+      - title: 人人开发 - 集可视化开发，应用市场，威客众包，PaaS云于一体的企业级应用服务平台
+        url: http://rrkf.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:36:31.000Z"
+        updatedAt: ""
+      - title: Trouvez les meilleurs Freelances et PME avec Freelance.com
+        url: https://www.freelance.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:37:21.000Z"
+        updatedAt: ""
+      - title: 解放号数智版—伴行数字化转型的软件产业互联网
+        url: https://www.jfh.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:40:26.000Z"
+        updatedAt: ""
+      - title: 开源众包-百万开发者,为您提供专业的软件开发服务
+        url: https://zb.oschina.net/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:40:45.000Z"
+        updatedAt: ""
+      - title: 云沃客_远程工作_在线商机_软件定制一站式云工作平台
+        url: https://www.clouderwork.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:41:29.000Z"
+        updatedAt: ""
+      - title: 实现网 - 按需雇佣 BAT 工程师、设计师
+        url: https://shixian.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:42:00.000Z"
+        updatedAt: ""
+      - title: 电鸭社区-专注远程办公及招聘-远程工作，从电鸭开始
+        url: https://eleduck.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-21T06:42:24.000Z"
+        updatedAt: ""
+  - id: ""
+    name: mermaid
+    items:
+      - title: mermaid · GitBook
+        url: https://mermaidjs.github.io/
+        tags: []
+        desc: ""
+        addedAt: "2019-02-25T08:25:21.000Z"
+        updatedAt: ""
+      - title: >-
+          mermaid - Markdownish syntax for generating flowcharts, sequence diagrams, class diagrams, gantt charts and
+          git graphs.
+        url: https://mermaidjs.github.io/#/
+        tags: []
+        desc: ""
+        addedAt: "2019-09-02T09:51:01.000Z"
+        updatedAt: ""
+      - title: Mermaid 学习 - xinet - 博客园
+        url: https://www.cnblogs.com/q735613050/p/9368331.html
+        tags: []
+        desc: ""
+        addedAt: "2019-09-04T07:59:02.000Z"
+        updatedAt: ""
+  - id: ""
+    name: ubuntu
+    items:
+      - title: Ubuntu | Lomorage Documentation
+        url: https://docs.lomorage.com/docs/Installation/lomorage-service/installation-ubuntu/
+        tags: []
+        desc: ""
+        addedAt: "2022-01-13T02:00:55.000Z"
+        updatedAt: ""
+      - title: Ubuntu 下 Oh My Zsh 的最佳实践「安装及配置」 - 比特麒麟的全栈之路 - SegmentFault 思否
+        url: https://segmentfault.com/a/1190000015283092
+        tags: []
+        desc: ""
+        addedAt: "2020-05-10T16:04:32.000Z"
+        updatedAt: ""
+      - title: 在Ubuntu 18.04系统中安装及配置Fusuma_Linux教程_云网牛站
+        url: https://ywnz.com/linuxjc/3106.html
+        tags: []
+        desc: ""
+        addedAt: "2019-09-30T01:25:25.000Z"
+        updatedAt: ""
+      - title: linux：ubuntu mysql 、redis和Mongodb
+        url: https://blog.csdn.net/sunzhanl/article/details/121942383
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T00:37:52.000Z"
+        updatedAt: ""
+      - title: mysql、redis、ftp服务安装
+        url: https://blog.csdn.net/wanglong1990421/article/details/113117367
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T01:13:46.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 个人资料
+    items:
+      - title: 员工计划
+        url: https://plans.computershare.com.hk/?coy=227662&lang=zh
+        tags: []
+        desc: ""
+        addedAt: "2020-05-05T07:56:10.000Z"
+        updatedAt: ""
+      - title: Kenneth Reitz
+        url: https://kennethreitz.org/
+        tags: []
+        desc: ""
+        addedAt: "2021-12-30T05:34:10.000Z"
+        updatedAt: ""
+      - title: PhotoPrism - 可私有部署，基于机器学习 TensorFlow 的图像自动分类、开源照片管理工具，类本地化 Google Photos 服务 - 小众软件
+        url: https://www.appinn.com/photoprism/
+        tags: []
+        desc: ""
+        addedAt: "2022-01-06T05:43:56.000Z"
+        updatedAt: ""
+      - title: 再见 Jenkins ！几行脚本搞定自动化部署，这款神器有点厉害！ - 掘金
+        url: https://juejin.cn/post/6963430116080910367
+        tags: []
+        desc: ""
+        addedAt: "2022-01-24T01:49:11.000Z"
+        updatedAt: ""
+      - title: 以全新的 Notion API，尝试全新的记账方式 - 少数派
+        url: https://sspai.com/post/66658
+        tags: []
+        desc: ""
+        addedAt: "2022-05-11T04:06:06.000Z"
+        updatedAt: ""
+      - title: Functional Programming For The Rest of Us | defmacro
+        url: https://www.defmacro.org/2006/06/19/fp.html
+        tags: []
+        desc: ""
+        addedAt: "2022-06-10T02:39:41.000Z"
+        updatedAt: ""
+      - title: (297) Muse Asia - YouTube
+        url: https://www.youtube.com/c/MuseAsia/playlists?view=50&sort=dd&shelf_id=9
+        tags: []
+        desc: ""
+        addedAt: "2022-07-20T10:41:31.000Z"
+        updatedAt: ""
+      - title: 不满意于现有书签工具，我做了一个专属自己的网址导航 - 少数派
+        url: https://sspai.com/post/71555
+        tags: []
+        desc: ""
+        addedAt: "2022-11-01T07:14:24.000Z"
+        updatedAt: ""
+      - title: 制作一个生产环境可用的PHP基础镜像 | 泛黄的日历
+        url: https://lihuaio.com/tech/docker/php-image/
+        tags: []
+        desc: ""
+        addedAt: "2022-11-01T08:14:05.000Z"
+        updatedAt: ""
+      - title: https://icanhazip.com
+        url: https://icanhazip.com/
+        tags: []
+        desc: ""
+        addedAt: "2022-12-08T06:37:13.000Z"
+        updatedAt: ""
+      - title: 在线接受短信的虚拟号码 - SMS-Activate
+        url: https://sms-activate.org/cn
+        tags: []
+        desc: ""
+        addedAt: "2022-12-09T07:43:09.000Z"
+        updatedAt: ""
+      - title: "regex101: build, test, and debug regex"
+        url: https://regex101.com/
+        tags: []
+        desc: ""
+        addedAt: "2022-12-21T05:06:24.000Z"
+        updatedAt: ""
+      - title: Kafka原理| ProcessOn免费在线作图,在线流程图,在线思维导图
+        url: https://www.processon.com/view/link/5fbe18cf6376894d8c65b213
+        tags: []
+        desc: ""
+        addedAt: "2023-01-12T01:49:04.000Z"
+        updatedAt: ""
+      - title: Ghibli Medley Piano 2 Hours💖 [轻松吉卜力] 吉卜力钢琴曲让你快乐🌹 - YouTube
+        url: https://www.youtube.com/watch?v=fhdX3Wcxwas&ab_channel=BGMGhibliStudio
+        tags: []
+        desc: ""
+        addedAt: "2023-06-02T05:05:37.000Z"
+        updatedAt: ""
+      - title: 从局域网访问WSL2 ｜ 青训营笔记 - 掘金
+        url: https://juejin.cn/post/7104311213500137479
+        tags: []
+        desc: ""
+        addedAt: "2023-06-21T05:05:26.000Z"
+        updatedAt: ""
+      - title: 2023年好用的Windows桌面美化整理软件推荐 - v1tx
+        url: https://www.v1tx.com/post/best-desktop-customization-software/
+        tags: []
+        desc: ""
+        addedAt: "2023-07-05T04:58:14.000Z"
+        updatedAt: ""
+      - title: (4 封私信 / 80 条消息) 怎样把休眠文件hiberfil.sys 移动到D盘？ - 知乎
+        url: https://www.zhihu.com/question/583167297
+        tags: []
+        desc: ""
+        addedAt: "2024-02-11T13:42:14.000Z"
+        updatedAt: ""
+      - title: windows文件自动整理分类工具推荐 | 爱加班的小刘
+        url: https://www.xiaoliu.life/p/20231003a/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-11T14:18:02.000Z"
+        updatedAt: ""
+      - title: 提升文件管理效率：如何利用文件管理软件自动分类整理大量文件_亮仔的杂货铺
+        url: https://lz90.com/102.html
+        tags: []
+        desc: ""
+        addedAt: "2024-02-11T14:19:29.000Z"
+        updatedAt: ""
+      - title: 最好的 6 个免费天气 API 接口对比测评 - 知乎
+        url: https://zhuanlan.zhihu.com/p/451158509
+        tags: []
+        desc: ""
+        addedAt: "2024-03-12T09:46:12.000Z"
+        updatedAt: ""
+      - title: NAS180129
+        url: http://192.168.1.46:5000/cgi-bin/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-18T15:43:18.000Z"
+        updatedAt: ""
+      - title: NAS180129
+        url: https://d21a.myqnapcloud.cn/cgi-bin/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-19T04:50:57.000Z"
+        updatedAt: ""
+      - title: QNAP Turbo NAS
+        url: http://192.168.1.46:5000/cgi-bin/main.html?1716152888
+        tags: []
+        desc: ""
+        addedAt: "2024-06-19T16:42:50.000Z"
+        updatedAt: ""
+      - title: kkFileView版本记录
+        url: http://192.168.100.28:40001/record
+        tags: []
+        desc: ""
+        addedAt: "2024-06-20T02:00:43.000Z"
+        updatedAt: ""
+      - title: "- Gogs"
+        url: http://192.168.1.46:3000/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-22T18:04:46.000Z"
+        updatedAt: ""
+      - title: Calibre-Web | 书籍
+        url: http://121.37.189.154:8000/cms/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-30T04:26:04.000Z"
+        updatedAt: ""
+      - title: 云小站_专享特惠_云产品推荐-阿里云
+        url: https://www.aliyun.com/minisite/goods?
+        tags: []
+        desc: ""
+        addedAt: "2024-07-11T03:26:24.000Z"
+        updatedAt: ""
+      - title: 破万卷,小说在线阅读和txt下载
+        url: https://www.powanjuan.cc/
+        tags: []
+        desc: ""
+        addedAt: "2024-07-25T06:58:20.000Z"
+        updatedAt: ""
+      - title: 【GitHub项目推荐--20个开源知识管理工具】【转载】_开源知识管理系统-CSDN博客
+        url: https://blog.csdn.net/j8267643/article/details/137246960
+        tags: []
+        desc: ""
+        addedAt: "2024-08-07T15:38:49.000Z"
+        updatedAt: ""
+      - title: 老王磁力 - 专业的磁力,磁力链接搜索引擎
+        url: https://laowangun.top/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-05T15:36:53.000Z"
+        updatedAt: ""
+      - title: 139.224.250.198
+        url: http://139.224.250.198:8000/
+        tags: []
+        desc: ""
+        addedAt: "2025-03-06T17:44:25.000Z"
+        updatedAt: ""
+      - title: 习题打印生成器(专业版) pro.dayin.page
+        url: https://pro.dayin.page/chinese/hanzi
+        tags: []
+        desc: ""
+        addedAt: "2025-04-04T15:48:53.000Z"
+        updatedAt: ""
+      - title: Free 女声 Music MP3 Download
+        url: https://pixabay.com/zh/music/search/%E5%A5%B3%E5%A3%B0/?content_type=authentic
+        tags: []
+        desc: ""
+        addedAt: "2025-08-02T07:21:16.000Z"
+        updatedAt: ""
+      - title: Releases · Tichau/FileConverter
+        url: https://github.com/Tichau/FileConverter/releases
+        tags: []
+        desc: ""
+        addedAt: "2025-09-10T07:41:10.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 工作目录
+    items:
+      - title: 登录 · GitLab-内网
+        url: http://192.168.100.10:8088/users/sign_in
+        tags: []
+        desc: ""
+        addedAt: "2024-05-16T06:32:59.000Z"
+        updatedAt: ""
+      - title: 禅道
+        url: http://192.168.100.10:81/zentao/user-login-L3plbnRhby9teS5odG1s.html
+        tags: []
+        desc: ""
+        addedAt: "2024-05-20T00:32:47.000Z"
+        updatedAt: ""
+      - title: 国信-禅道
+        url: >-
+          https://dev.halosee.com/zentao/user-login-L3plbnRhby9leGVjdXRpb24tY3JlYXRlLmh0bWw.dGlkPXJydnRxcGxz.html?tid=rrvtqpls
+        tags: []
+        desc: ""
+        addedAt: "2023-11-23T07:01:49.000Z"
+        updatedAt: ""
+      - title: Nexus
+        url: http://58.34.94.186:8059/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-19T02:32:31.000Z"
+        updatedAt: ""
+      - title: ProcessOn - 我的文件
+        url: https://www.processon.com/diagrams
+        tags: []
+        desc: ""
+        addedAt: "2023-11-01T00:42:04.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 公司内网后台
+    items:
+      - title: Admin | login
+        url: http://192.168.100.28:40000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-05-15T12:09:27.000Z"
+        updatedAt: ""
+      - title: KubePi
+        url: http://192.168.100.16:8084/kubepi/login?redirect=%2Fclusters
+        tags: []
+        desc: ""
+        addedAt: "2024-05-15T12:09:57.000Z"
+        updatedAt: ""
+      - title: KubePi-develop
+        url: http://192.168.100.16:8084/kubepi/dashboard/pods?cluster=secdt-develop
+        tags: []
+        desc: ""
+        addedAt: "2024-05-15T12:13:32.000Z"
+        updatedAt: ""
+      - title: KubePi-测试环境
+        url: http://192.168.100.27:8088/kubepi/clusters
+        tags: []
+        desc: ""
+        addedAt: "2024-05-15T12:14:17.000Z"
+        updatedAt: ""
+      - title: "SSL\_VPN"
+        url: https://58.34.94.186:8443/login/login.html
+        tags: []
+        desc: ""
+        addedAt: "2024-05-15T04:44:50.000Z"
+        updatedAt: ""
+      - title: 开发环境-智慧维保综合集成平台
+        url: http://192.168.100.15:30006/#/login?redirectPath=%2Fhome&tenantCode=SECDT-PORTAL-SYS
+        tags: []
+        desc: ""
+        addedAt: "2024-05-17T07:40:42.000Z"
+        updatedAt: ""
+      - title: 智慧维保综合集成平台
+        url: http://192.168.100.28:40006/#/login?redirectPath=%2Fhome&tenantCode=SECDT-PORTAL-SYS
+        tags: []
+        desc: ""
+        addedAt: "2024-05-17T07:54:56.000Z"
+        updatedAt: ""
+      - title: 施工管理系统 - 首页
+        url: http://192.168.100.28:40007/index
+        tags: []
+        desc: ""
+        addedAt: "2024-05-17T07:55:03.000Z"
+        updatedAt: ""
+      - title: Nacos
+        url: http://192.168.100.16:8087/nacos/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-06-29T06:49:48.000Z"
+        updatedAt: ""
+      - title: 192.168.100.12:9200/_cat/indices?v--查看索引信息
+        url: http://192.168.100.12:9200/_cat/indices?v
+        tags: []
+        desc: ""
+        addedAt: "2024-06-07T08:21:12.000Z"
+        updatedAt: ""
+      - title: Mrdoc
+        url: http://192.168.100.12:10086/
+        tags: []
+        desc: ""
+        addedAt: "2024-06-14T01:38:57.000Z"
+        updatedAt: ""
+      - title: skywalking-管理地址
+        url: http://192.168.100.15:30031/General-Service/Services
+        tags: []
+        desc: ""
+        addedAt: "2024-06-07T06:59:53.000Z"
+        updatedAt: ""
+      - title: Admin | 服务运行状况
+        url: http://192.168.100.28:40000/#/serviceOperationMonitoring/servicesRunStatus
+        tags: []
+        desc: ""
+        addedAt: "2024-08-15T05:44:19.000Z"
+        updatedAt: ""
+      - title: 测试环境同步普元-组织机构接口
+        url: http://192.168.100.28:40006/eos/eosSync/orgBatchSync/api
+        tags: []
+        desc: ""
+        addedAt: "2024-08-15T05:44:28.000Z"
+        updatedAt: ""
+      - title: 测试环境-普元人员数据同步
+        url: http://192.168.100.28:40006/eos/eosSync/personBatchSync/api
+        tags: []
+        desc: ""
+        addedAt: "2024-08-16T01:37:35.000Z"
+        updatedAt: ""
+      - title: 申电云-框架3.0
+        url: http://192.168.100.28:40016/dashboard/workbench
+        tags: []
+        desc: ""
+        addedAt: "2024-09-29T10:46:26.000Z"
+        updatedAt: ""
+      - title: 申电云UI设计规范文档2.0 - Feishu Docs
+        url: https://d4f70eqzvh.feishu.cn/docx/WqhDdIsS1oGizqxTjefc0p7SnDg
+        tags: []
+        desc: ""
+        addedAt: "2024-09-29T10:54:16.000Z"
+        updatedAt: ""
+      - title: 公司测试-资源监控
+        url: http://192.168.100.24:3000/dashboards
+        tags: []
+        desc: ""
+        addedAt: "2025-01-23T09:34:05.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 公司后台
+    items:
+      - title: 微服务管理平台2.0
+        url: http://58.34.94.186:40000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-09-28T03:03:39.000Z"
+        updatedAt: ""
+      - title: KubePi-公司开发环境
+        url: http://58.34.94.186:1684/kubepi/clusters
+        tags: []
+        desc: ""
+        addedAt: "2023-06-27T06:23:36.000Z"
+        updatedAt: ""
+      - title: KubePi-公司测试环境
+        url: http://58.34.94.186:38088/kubepi/login?redirect=%2F
+        tags: []
+        desc: ""
+        addedAt: "2023-12-13T02:31:15.000Z"
+        updatedAt: ""
+      - title: "[Jenkins]-外网地址"
+        url: http://58.34.94.186:1685/login?from=%2F
+        tags: []
+        desc: ""
+        addedAt: "2023-10-27T02:04:21.000Z"
+        updatedAt: ""
+      - title: 工作台 [Jenkins]
+        url: http://192.168.100.16:8085/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-25T02:19:12.000Z"
+        updatedAt: ""
+      - title: 申电云低代码平台-微服务开发平台
+        url: http://192.168.100.11:8769/mvue/login?redirect=%2Fhome
+        tags: []
+        desc: ""
+        addedAt: "2023-06-14T03:09:23.000Z"
+        updatedAt: ""
+      - title: Nacos-外网地址
+        url: http://58.34.94.186:1687/nacos/#/configurationManagement?dataId=&group=&appName=&namespace=&pageSize=&pageNo=
+        tags: []
+        desc: ""
+        addedAt: "2023-10-27T02:04:58.000Z"
+        updatedAt: ""
+      - title: 运设部综合管理系统
+        url: https://4ytsgs.axshare.com/#id=7yov4d&p=%E4%B8%93%E5%AE%B6%E7%B3%BB%E7%BB%9F&g=1
+        tags: []
+        desc: ""
+        addedAt: "2023-04-20T06:52:28.000Z"
+        updatedAt: ""
+      - title: 短信-邮件-后台
+        url: http://58.34.94.186:30013/#/user/login
+        tags: []
+        desc: ""
+        addedAt: "2023-07-20T02:33:04.000Z"
+        updatedAt: ""
+      - title: sonar-代码检查
+        url: http://58.34.94.186:9000/projects
+        tags: []
+        desc: ""
+        addedAt: "2023-07-27T07:50:44.000Z"
+        updatedAt: ""
+      - title: 主页 - Elastic
+        url: http://58.34.94.186:1688/app/home#/
+        tags: []
+        desc: ""
+        addedAt: "2023-07-06T07:20:46.000Z"
+        updatedAt: ""
+      - title: 统一管理后台
+        url: http://172.20.37.220/#/
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T09:20:11.000Z"
+        updatedAt: ""
+      - title: 流程引擎测试平台
+        url: http://58.34.94.186:28000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-05-24T08:37:35.000Z"
+        updatedAt: ""
+      - title: 地铁建设综合业务管理平台
+        url: http://58.34.94.186:30002/login
+        tags: []
+        desc: ""
+        addedAt: "2023-06-02T01:28:26.000Z"
+        updatedAt: ""
+      - title: 用户中心
+        url: http://58.34.94.186:30001/#/home
+        tags: []
+        desc: ""
+        addedAt: "2023-05-15T08:31:47.000Z"
+        updatedAt: ""
+      - title: 帆软-数据决策系统
+        url: http://58.34.94.186:28080/webroot/decision#?activeTab=dec-tabs-homepage
+        tags: []
+        desc: ""
+        addedAt: "2023-11-06T05:12:01.000Z"
+        updatedAt: ""
+      - title: JeecgBoot低代码平台 v3.6.0大版本发布—1024 程序员节快乐~ - JEECG官方博客 - OSCHINA - 中文开源技术交流社区
+        url: https://my.oschina.net/jeecg/blog/10120197
+        tags: []
+        desc: ""
+        addedAt: "2023-11-15T09:30:23.000Z"
+        updatedAt: ""
+      - title: JEECG官方网站 - 基于BPM的低代码开发平台(低代码平台_零代码平台_工作流平台优秀服务商)
+        url: https://jeecg.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-11-15T09:30:19.000Z"
+        updatedAt: ""
+      - title: 微服务管理后台-SECDT-FMP
+        url: http://58.34.94.186:30000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-05-05T01:09:54.000Z"
+        updatedAt: ""
+      - title: 上海申电云数字科技有限公司_城市轨道交通信息化业务,、智慧化业务,智慧城轨建设,智慧城轨运营
+        url: http://www.sec-dt.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-12-21T05:19:46.000Z"
+        updatedAt: ""
+      - title: 申电云-集团VPN账号申请
+        url: >-
+          https://docs.qq.com/form/page/DVkVRZmhjeWVBbVpB?code=o0Y4lL2iGvIaSvtWyfNfHlF6yQc-9bnRnYNup_fj5vM&state=weworklogin#/fill
+        tags: []
+        desc: ""
+        addedAt: "2024-01-24T01:45:55.000Z"
+        updatedAt: ""
+      - title: 文档管理系统
+        url: http://58.34.94.186:40008/login
+        tags: []
+        desc: ""
+        addedAt: "2024-02-28T04:13:08.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 故障项目资料
+    items:
+      - title: 故障项目管理平台
+        url: http://58.34.94.186:30016/login
+        tags: []
+        desc: ""
+        addedAt: "2023-06-30T11:19:34.000Z"
+        updatedAt: ""
+      - title: 获取accessToken - 设施设备树开放接口
+        url: https://apifox.com/apidoc/shared-0a8bb356-554f-4ed5-9ed4-e32700abffc3/api-101513207
+        tags: []
+        desc: ""
+        addedAt: "2023-08-23T02:42:49.000Z"
+        updatedAt: ""
+      - title: weblogic补丁升级详细步骤,18.7.17补丁更新-CSDN博客
+        url: >-
+          https://blog.csdn.net/F8588861/article/details/101747605?utm_medium=distribute.pc_feed_404.none-task-blog-2~default~BlogCommendFromBaidu~Rate-9-101747605-blog-null.262^v1^pc_404_mixedpudn&depth_1-utm_source=distribute.pc_feed_404.none-task-blog-2~default~BlogCommendFromBaidu~Rate-9-101747605-blog-null.262^v1^pc_404_mixedpud
+        tags: []
+        desc: ""
+        addedAt: "2023-10-09T09:43:30.000Z"
+        updatedAt: ""
+      - title: 故障项目接口文档-swagger
+        url: http://58.34.94.186:30016/fault-server/fault/swagger-ui/index.html#/
+        tags: []
+        desc: ""
+        addedAt: "2023-10-10T08:32:29.000Z"
+        updatedAt: ""
+      - title: 生产力布局
+        url: https://www.xiaopiu.com/web/byId?type=project&id=64a4c1ea9a3fe0d43b444451
+        tags: []
+        desc: ""
+        addedAt: "2023-07-13T09:13:57.000Z"
+        updatedAt: ""
+      - title: SDY-申通地铁故障管理系统
+        url: https://www.xiaopiu.com/web/byId?type=project&id=642a23f2d1015110fafc6f17
+        tags: []
+        desc: ""
+        addedAt: "2023-06-09T08:57:51.000Z"
+        updatedAt: ""
+      - title: 申电云小平台oa管理
+        url: https://www.xiaopiu.com/web/byId?type=project&id=640825f2d1015110faf75482
+        tags: []
+        desc: ""
+        addedAt: "2023-05-26T10:00:42.000Z"
+        updatedAt: ""
+      - title: 生产力布局-更新部分
+        url: https://www.xiaopiu.com/web/byId?type=project&id=64d18eb0940bbb14e4f27d8f
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T02:46:36.000Z"
+        updatedAt: ""
+      - title: 故障&综合业务管理项目排期计划.xlsx
+        url: >-
+          https://baiyao-my.sharepoint.com/:x:/g/personal/93109934_baiyao_onmicrosoft_com/EQcfYmXT0pBAmsjnbHR-slcBhaLu-XRk-Tz70T88rruIeA?rtime=8ZC-KKWG20g
+        tags: []
+        desc: ""
+        addedAt: "2023-07-17T09:06:56.000Z"
+        updatedAt: ""
+      - title: 【测试用例-思维导图】-2023年10月9日-WX
+        url: https://www.kdocs.cn/view/l/cccuoxVtaFNy
+        tags: []
+        desc: ""
+        addedAt: "2023-10-16T06:09:04.000Z"
+        updatedAt: ""
+      - title: SC-001测试计划V1.0版本
+        url: https://docs.qq.com/sheet/DQmdrWWNJd3VwZHdS?tab=000001
+        tags: []
+        desc: ""
+        addedAt: "2023-10-16T09:07:06.000Z"
+        updatedAt: ""
+      - title: 开放平台简介 - 故障树开放接口
+        url: https://apifox.com/apidoc/shared-7da74192-2a41-4daa-a05b-58b722aa0b3b
+        tags: []
+        desc: ""
+        addedAt: "2023-10-26T09:38:01.000Z"
+        updatedAt: ""
+      - title: 【测试用例-思维导图】-2023年11月7日-WX-故障处置闭环部分
+        url: https://www.kdocs.cn/view/l/cc9AvGy5VPQC
+        tags: []
+        desc: ""
+        addedAt: "2023-11-07T04:57:43.000Z"
+        updatedAt: ""
+      - title: 运设部OA-设施设备管理平台
+        url: http://172.20.37.242:30017/home
+        tags: []
+        desc: ""
+        addedAt: "2023-11-17T07:58:25.000Z"
+        updatedAt: ""
+      - title: 设施设备管理平台-申电云环境
+        url: http://58.34.94.186:30012/login
+        tags: []
+        desc: ""
+        addedAt: "2023-11-28T00:33:16.000Z"
+        updatedAt: ""
+      - title: 故障环境信息
+        url: http://121.37.189.154:8082//share/trOJC64DONgQ
+        tags: []
+        desc: ""
+        addedAt: "2024-09-24T11:13:32.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 施工项目资料
+    items:
+      - title: 施工管理平台需求跟踪表1027
+        url: https://docs.qq.com/sheet/DSEZDU0NSeXhhR3lQ?tab=BB08J2
+        tags: []
+        desc: ""
+        addedAt: "2023-11-08T06:36:59.000Z"
+        updatedAt: ""
+      - title: 智能运维管理平台-画图工具
+        url: http://emis.pdhappy.com/#/login?redirect=%2F315%2FselectManagement41
+        tags: []
+        desc: ""
+        addedAt: "2024-01-11T10:22:04.000Z"
+        updatedAt: ""
+      - title: 施工大屏首页-生产环境
+        url: http://172.20.32.116:30001/dataBoard
+        tags: []
+        desc: ""
+        addedAt: "2024-04-17T01:33:33.000Z"
+        updatedAt: ""
+      - title: magic-api v2.0.0
+        url: http://192.168.100.15:30026/admin-api/rule-server/rule/magic/web/index.html
+        tags: []
+        desc: ""
+        addedAt: "2024-05-30T09:01:29.000Z"
+        updatedAt: ""
+      - title: 国信-开发任务评估与拆分
+        url: https://www.kdocs.cn/l/cb3naCwcwIgp
+        tags: []
+        desc: ""
+        addedAt: "2024-06-18T05:50:30.000Z"
+        updatedAt: ""
+      - title: 2024年6月10--6月16日项目周报-施工管理
+        url: https://www.kdocs.cn/l/ces1TT1JYEqK
+        tags: []
+        desc: ""
+        addedAt: "2024-06-18T05:52:42.000Z"
+        updatedAt: ""
+      - title: Welcome to 上海地铁检修施工管理系统[运行环境]
+        url: http://172.20.32.3/indexReal-2.0.jsp#
+        tags: []
+        desc: ""
+        addedAt: "2024-07-01T04:43:02.000Z"
+        updatedAt: ""
+      - title: 施工管理平台使用问题跟踪表
+        url: https://docs.qq.com/sheet/DS2xteWFNQnZaSWd4?tab=3wtpmd
+        tags: []
+        desc: ""
+        addedAt: "2024-07-19T03:20:11.000Z"
+        updatedAt: ""
+      - title: 组织冲突校验实现逻辑 - boardmix
+        url: https://boardmix.cn/app/editor/7f21ZHFFurE8Bkn58zQvVw?inviteCode=8Nl9I7
+        tags: []
+        desc: ""
+        addedAt: "2024-07-23T08:54:35.000Z"
+        updatedAt: ""
+      - title: 代码扫描结果
+        url: http://192.168.100.12:9000/project/issues?id=construction_backend&resolved=false&types=BUG
+        tags: []
+        desc: ""
+        addedAt: "2024-08-16T02:34:37.000Z"
+        updatedAt: ""
+      - title: cm- HAProxy
+        url: http://172.20.31.45:8080/haproxy/stats
+        tags: []
+        desc: ""
+        addedAt: "2024-09-12T09:09:29.000Z"
+        updatedAt: ""
+      - title: 生产环境问题-1015
+        url: https://docs.qq.com/aio/DTXJRSENNVWpXb3Fy?p=xrXeE31MxQuvboPAxlcd9X
+        tags: []
+        desc: ""
+        addedAt: "2024-10-15T08:30:44.000Z"
+        updatedAt: ""
+      - title: 任务调度中心-测试环境
+        url: http://192.168.100.28:40007/xxl-job/joblog
+        tags: []
+        desc: ""
+        addedAt: "2024-10-20T09:24:09.000Z"
+        updatedAt: ""
+      - title: 任务调度中心-开发环境
+        url: http://192.168.100.15:30026/xxl-job/joblog
+        tags: []
+        desc: ""
+        addedAt: "2024-10-20T09:24:22.000Z"
+        updatedAt: ""
+      - title: 图形化线路管理 - 智能运维管理平台
+        url: http://192.168.100.27:7700/#/select/selectManagement
+        tags: []
+        desc: ""
+        addedAt: "2024-11-03T07:28:31.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 普元资料
+    items:
+      - title: 主数据管理平台-接口文档
+        url: >-
+          http://help.primeton.com/mdm/7.1GA/guide/product-doc/api_document/api_doc.html#%E5%AF%BC%E5%87%BA%E5%AD%97%E5%85%B8%E6%95%B0%E6%8D%AE
+        tags: []
+        desc: ""
+        addedAt: "2023-09-13T06:56:08.000Z"
+        updatedAt: ""
+      - title: 普元-流程引擎接口文档
+        url: http://58.34.94.186:28083/swagger-ui.html
+        tags: []
+        desc: ""
+        addedAt: "2023-07-20T07:08:39.000Z"
+        updatedAt: ""
+      - title: Swagger UI-28083
+        url: http://192.168.100.27:28083/swagger-ui.html?urls.primaryName=bfpcenter
+        tags: []
+        desc: ""
+        addedAt: "2023-09-07T03:24:35.000Z"
+        updatedAt: ""
+      - title: Swagger UI-48084
+        url: http://192.168.100.27:48084/swagger-ui.html
+        tags: []
+        desc: ""
+        addedAt: "2023-09-07T03:25:24.000Z"
+        updatedAt: ""
+      - title: 普元-流程引擎资料
+        url: http://ge.primeton.com:31167/prod/bpsbook/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-24T08:20:25.000Z"
+        updatedAt: ""
+      - title: >-
+          Platform8.2LA3调用/opr/work-item/get-approval-msg-by-task-id，流程实例结束后，查询相关工作项的审批意见报错：Can not find the workitem by
+          workItemID: XXX - 00_普元产品知识库 - 普元技术文档库（官方）
+        url: http://doc.primeton.com/pages/viewpage.action?pageId=82181837
+        tags: []
+        desc: ""
+        addedAt: "2023-06-14T01:17:03.000Z"
+        updatedAt: ""
+      - title: 04_ESB - 00_普元产品知识库 - 普元技术文档库（官方）
+        url: http://doc.primeton.com/display/EOSPlaform/04_ESB
+        tags: []
+        desc: ""
+        addedAt: "2023-04-25T05:58:44.000Z"
+        updatedAt: ""
+      - title: Swagger UI
+        url: http://192.168.100.23:28083/swagger-ui.html
+        tags: []
+        desc: ""
+        addedAt: "2023-12-08T06:27:39.000Z"
+        updatedAt: ""
+      - title: 14 queryPersonWorkItems：查询用户的工作项列表 - 104_BPS Platform文档库 - 普元技术文档库（官方）
+        url: https://doc.primeton.com:29091/pages/viewpage.action?pageId=1475402
+        tags: []
+        desc: ""
+        addedAt: "2023-12-13T08:57:12.000Z"
+        updatedAt: ""
+      - title: 关于账号锁定解锁说明 | EOS8
+        url: http://help.primeton.com/eos/8.2GA/faq_reference/login_lock.html
+        tags: []
+        desc: ""
+        addedAt: "2024-02-22T01:56:34.000Z"
+        updatedAt: ""
+      - title: EOS8应用组件说明 | EOS8
+        url: http://help.primeton.com/eos/8.2GA/faq_reference/app_component_illustrate.html
+        tags: []
+        desc: ""
+        addedAt: "2024-02-22T01:58:11.000Z"
+        updatedAt: ""
+      - title: 普元28083对应外网接口api
+        url: http://58.34.94.186:6602/swagger-ui.html
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T09:40:24.000Z"
+        updatedAt: ""
+      - title: 普元afcenter-48084对应外网接口api
+        url: http://58.34.94.186:6601/swagger-ui.html
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T09:41:18.000Z"
+        updatedAt: ""
+      - title: 性能调优指南 | EOS Low-Code Platform 8
+        url: http://help.primeton.com/eos/8.3.3/faq_reference/performance_tuning.html
+        tags: []
+        desc: ""
+        addedAt: "2025-07-11T09:34:17.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 前端学习
+    items:
+      - title: 十分钟，带你了解 Vue3 的新写法
+        url: https://mp.weixin.qq.com/s/E9y6WpaRfwz_4gSATc4i-A
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T09:08:57.000Z"
+        updatedAt: ""
+      - title: 前端开发技术栈（工具篇）：2023深入了解快速开发工具vite的安装和使用（详细） 58.1k stars
+        url: https://mp.weixin.qq.com/s/vwCbvccTFR8XXnSzdjQ-pQ
+        tags: []
+        desc: ""
+        addedAt: "2023-08-14T01:13:50.000Z"
+        updatedAt: ""
+      - title: 动态计算
+        url: http://fast-crud.docmirror.cn/naive/#/crud/basis/compute
+        tags: []
+        desc: ""
+        addedAt: "2023-09-12T02:11:18.000Z"
+        updatedAt: ""
+      - title: ArcGIS API For JavaScript Font字体简介，下载及本地部署_arial-unicode-ms-regular_一点点GIS的博客-CSDN博客
+        url: https://blog.csdn.net/kuching_2011/article/details/118570197
+        tags: []
+        desc: ""
+        addedAt: "2023-09-20T09:22:48.000Z"
+        updatedAt: ""
+      - title: Pinia | The intuitive store for Vue.js
+        url: https://pinia.vuejs.org/zh/
+        tags: []
+        desc: ""
+        addedAt: "2023-10-11T09:32:53.000Z"
+        updatedAt: ""
+      - title: Home | Vite中文网
+        url: https://vitejs.cn/
+        tags: []
+        desc: ""
+        addedAt: "2023-10-11T09:33:16.000Z"
+        updatedAt: ""
+      - title: 菜单 Menu - Naive UI
+        url: https://www.naiveui.com/zh-CN/os-theme/components/menu#default-expanded-keys.vue
+        tags: []
+        desc: ""
+        addedAt: "2023-10-25T03:19:49.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 申电云
+    items:
+      - title: 金山文档
+        url: https://www.kdocs.cn/share
+        tags: []
+        desc: ""
+        addedAt: "2023-04-17T06:51:28.000Z"
+        updatedAt: ""
+      - title: 架构图-参考
+        url: https://www.zhihu.com/tardis/zm/art/380775914?source_id=1003
+        tags: []
+        desc: ""
+        addedAt: "2023-05-04T02:26:02.000Z"
+        updatedAt: ""
+      - title: "技术文档中的各种架构图该怎么画？\_by彭文华-鸟哥笔记"
+        url: https://www.niaogebiji.com/article-71681-1.html
+        tags: []
+        desc: ""
+        addedAt: "2023-05-04T03:11:01.000Z"
+        updatedAt: ""
+      - title: 移动App开发，如何确保Android & iOS应用程序的安全性？ | 人人都是产品经理
+        url: https://www.woshipm.com/it/4075122.html
+        tags: []
+        desc: ""
+        addedAt: "2023-05-19T09:24:00.000Z"
+        updatedAt: ""
+      - title: Windows Terminal下Cmder的配置 - 掘金
+        url: https://juejin.cn/post/7243828459289149499
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T02:38:57.000Z"
+        updatedAt: ""
+      - title: 搜索AI伙伴
+        url: https://chat.baidu.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-12T05:06:21.000Z"
+        updatedAt: ""
+      - title: Ingress · Kubernetes 中文指南——云原生应用架构实战手册
+        url: https://jimmysong.io/kubernetes-handbook/concepts/ingress.html
+        tags: []
+        desc: ""
+        addedAt: "2023-08-07T01:47:53.000Z"
+        updatedAt: ""
+      - title: 工务监测业务管理系统
+        url: http://58.34.94.186:40015/login?redirect=%2FpageEdit
+        tags: []
+        desc: ""
+        addedAt: "2024-03-27T03:04:56.000Z"
+        updatedAt: ""
+      - title: 172.20.37.241:30006/eos/eosSync/orgBatchSync/api
+        url: http://172.20.37.241:30006/eos/eosSync/orgBatchSync/api
+        tags: []
+        desc: ""
+        addedAt: "2024-04-01T09:01:45.000Z"
+        updatedAt: ""
+  - id: ""
+    name: mscp系统
+    items:
+      - title: mscp-admin 管理控制台
+        url: http://10.2.129.62:7003/console/login/LoginForm.jsp
+        tags: []
+        desc: ""
+        addedAt: "2023-10-13T09:32:06.000Z"
+        updatedAt: ""
+      - title: rptAdmin管理控制台
+        url: http://10.2.129.62:7080/console/login/LoginForm.jsp
+        tags: []
+        desc: ""
+        addedAt: "2023-10-13T11:49:39.000Z"
+        updatedAt: ""
+      - title: WebLogic 踩坑记录 | plusNaN
+        url: https://plusnan.me/2018/11/02/weblogic-caution/#%E8%BF%90%E7%BB%B4%E9%98%B6%E6%AE%B5
+        tags: []
+        desc: ""
+        addedAt: "2023-10-17T04:48:11.000Z"
+        updatedAt: ""
+      - title: Weblogic 打补丁冲突检测慢---解决方法 - beawh - 博客园
+        url: https://www.cnblogs.com/vzhangxk/p/13365457.html
+        tags: []
+        desc: ""
+        addedAt: "2023-10-17T04:50:12.000Z"
+        updatedAt: ""
+      - title: WebLogic服务器打补丁（11g/12c） -云博客
+        url: https://www.winkp.com/50438.html
+        tags: []
+        desc: ""
+        addedAt: "2023-10-17T04:54:28.000Z"
+        updatedAt: ""
+      - title: mscp_domain - WLS 控制台
+        url: http://10.2.129.62:7003/console/console.portal?_nfpb=true&_pageLabel=MBeanSearchPage
+        tags: []
+        desc: ""
+        addedAt: "2023-10-09T09:07:39.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 监护办
+    items:
+      - title: 线上-安全保护区在线审查系统
+        url: http://172.20.40.213/pages/login.html
+        tags: []
+        desc: ""
+        addedAt: "2024-01-24T10:34:09.000Z"
+        updatedAt: ""
+      - title: Supervisor Status
+        url: http://10.1.47.87:9001/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-19T10:13:23.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 架构知识
+    items:
+      - title: Documentation | Apache APISIX® -- Cloud-Native API Gateway
+        url: https://apisix.apache.org/zh/docs/
+        tags: []
+        desc: ""
+        addedAt: "2023-10-27T00:33:09.000Z"
+        updatedAt: ""
+      - title: 分布式任务调度平台XXL-JOB
+        url: >-
+          https://www.xuxueli.com/xxl-job/#2.4%20%E9%85%8D%E7%BD%AE%E9%83%A8%E7%BD%B2%E2%80%9C%E6%89%A7%E8%A1%8C%E5%99%A8%E9%A1%B9%E7%9B%AE%E2%80%9D
+        tags: []
+        desc: ""
+        addedAt: "2023-06-20T02:40:00.000Z"
+        updatedAt: ""
+      - title: Point, line, and polygon styles | Documentation | ArcGIS Developers
+        url: >-
+          https://developers.arcgis.com/documentation/mapping-apis-and-services/visualization/point-line-and-polygon-styles/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-02T05:51:47.000Z"
+        updatedAt: ""
+      - title: sonarqube搭建及使用 - mvpbang - 博客园
+        url: https://www.cnblogs.com/xiaochina/p/17019576.html
+        tags: []
+        desc: ""
+        addedAt: "2023-12-19T02:40:21.000Z"
+        updatedAt: ""
+      - title: uni.scanCode(OBJECT) | uni-app官网
+        url: https://uniapp.dcloud.net.cn/api/system/barcode.html
+        tags: []
+        desc: ""
+        addedAt: "2024-03-26T05:39:24.000Z"
+        updatedAt: ""
+      - title: Redis集群 - 废物大师兄 - 博客园
+        url: https://www.cnblogs.com/cjsblog/p/9048545.html
+        tags: []
+        desc: ""
+        addedAt: "2024-04-19T07:26:09.000Z"
+        updatedAt: ""
+      - title: springboot竟然有5种默认的加载路径，你未必都知道 - 良工说技术 - 博客园
+        url: https://www.cnblogs.com/teach/p/16320499.html
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T05:19:04.000Z"
+        updatedAt: ""
+      - title: Mysql集群:主从同步,负载均与读写分离 - 掘金
+        url: https://juejin.cn/post/7252712402968543290
+        tags: []
+        desc: ""
+        addedAt: "2024-05-06T10:21:14.000Z"
+        updatedAt: ""
+      - title: Redis主从模式部署 | 程序猿DD
+        url: >-
+          https://www.didispace.com/installation-guide/middleware/redis-master-slave.html#%E9%85%8D%E7%BD%AE%E6%9C%8D%E5%8A%A1
+        tags: []
+        desc: ""
+        addedAt: "2024-05-07T08:30:03.000Z"
+        updatedAt: ""
+      - title: MySQL高可用搭建方案之（MHA）-腾讯云开发者社区-腾讯云
+        url: https://cloud.tencent.com/developer/article/2328428
+        tags: []
+        desc: ""
+        addedAt: "2024-05-17T01:22:07.000Z"
+        updatedAt: ""
+      - title: minio对象存储四台服务器部署4个节点集群 - 村尚chun叔 - 博客园
+        url: https://www.cnblogs.com/chunjeh/p/17509003.html
+        tags: []
+        desc: ""
+        addedAt: "2024-06-19T09:00:48.000Z"
+        updatedAt: ""
+      - title: s3cmd的使用 - 孙红雷哔哔 - 博客园
+        url: https://www.cnblogs.com/sunhongleibibi/p/11661123.html
+        tags: []
+        desc: ""
+        addedAt: "2024-07-11T09:16:19.000Z"
+        updatedAt: ""
+      - title: 怎麼操作 Ansible？ · 現代 IT 人一定要知道的 Ansible 自動化組態技巧
+        url: https://chusiang.gitbooks.io/automate-with-ansible/content/06.how-to-use-the-ansible.html
+        tags: []
+        desc: ""
+        addedAt: "2024-09-05T06:36:57.000Z"
+        updatedAt: ""
+      - title: PXC-官网
+        url: https://www.percona.com/downloads#percona-xtradb-cluster
+        tags: []
+        desc: ""
+        addedAt: "2024-09-09T06:18:44.000Z"
+        updatedAt: ""
+      - title: 使用Keepalived构建LVS高可用集群 - 昀溪 - 博客园
+        url: https://www.cnblogs.com/rexcheny/p/10778636.html
+        tags: []
+        desc: ""
+        addedAt: "2024-09-26T14:42:18.000Z"
+        updatedAt: ""
+      - title: ECMAScript 5 | Can I use... Support tables for HTML5, CSS3, etc
+        url: https://caniuse.com/es5
+        tags: []
+        desc: ""
+        addedAt: "2024-10-15T03:12:48.000Z"
+        updatedAt: ""
+      - title: Mysql之日常运维命令总结 - *一炁化三清* - 博客园
+        url: https://www.cnblogs.com/OpenSourceSite/p/18291399
+        tags: []
+        desc: ""
+        addedAt: "2024-11-20T12:23:03.000Z"
+        updatedAt: ""
+      - title: Fix ”sub-process /usr/bin/dpkg returned an error code (1)"
+        url: https://phoenixnap.com/kb/fix-sub-process-usr-bin-dpkg-returned-error-code-1
+        tags: []
+        desc: ""
+        addedAt: "2024-11-28T03:48:46.000Z"
+        updatedAt: ""
+      - title: 【最佳实践】MySQL数据库迁移到PXC集群 - likingzi - 博客园
+        url: https://www.cnblogs.com/likingzi/p/18298846
+        tags: []
+        desc: ""
+        addedAt: "2024-12-05T09:55:05.000Z"
+        updatedAt: ""
+      - title: 数据库审计工具--Yearning 3.1.9版本安装_yearning 设置中文-CSDN博客
+        url: https://blog.csdn.net/m0_65879354/article/details/143798676
+        tags: []
+        desc: ""
+        addedAt: "2025-01-08T09:02:32.000Z"
+        updatedAt: ""
+      - title: snipe-it.readme.io
+        url: https://snipe-it.readme.io/docs/docker
+        tags: []
+        desc: ""
+        addedAt: "2025-07-11T04:05:04.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 维保大屏
+    items:
+      - title: 设备大屏-生产环境
+        url: http://172.20.33.145:10976/#/
+        tags: []
+        desc: ""
+        addedAt: "2024-01-06T04:10:07.000Z"
+        updatedAt: ""
+      - title: 生产大屏-生产环境
+        url: http://172.20.33.144:7097/index
+        tags: []
+        desc: ""
+        addedAt: "2023-10-19T00:59:23.000Z"
+        updatedAt: ""
+      - title: 生产大屏-填报系统
+        url: http://172.20.33.147/login
+        tags: []
+        desc: ""
+        addedAt: "2024-02-06T07:49:25.000Z"
+        updatedAt: ""
+      - title: GEBR分析
+        url: http://172.20.37.242:30034/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-29T09:28:54.000Z"
+        updatedAt: ""
+      - title: Swagger UI
+        url: http://172.20.33.145:8980/dy/swagger-ui/index.html#
+        tags: []
+        desc: ""
+        addedAt: "2024-01-06T03:38:15.000Z"
+        updatedAt: ""
+      - title: 全线网-城轨车辆走行部及轮轨健康管理与智慧运维平台
+        url: http://172.20.32.45:8086/cgdm450/monitor/homePage
+        tags: []
+        desc: ""
+        addedAt: "2024-01-11T11:10:14.000Z"
+        updatedAt: ""
+      - title: Dashboard [Jenkins]
+        url: http://172.20.33.139:8080/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-06T08:32:35.000Z"
+        updatedAt: ""
+      - title: 生产大屏-测试环境-填报系统
+        url: http://172.20.37.242:30032/login?redirect=/screen/cycleTasks
+        tags: []
+        desc: ""
+        addedAt: "2024-02-23T02:40:55.000Z"
+        updatedAt: ""
+      - title: 生产大屏-测试环境
+        url: http://172.20.37.242:30031/index
+        tags: []
+        desc: ""
+        addedAt: "2024-02-23T02:41:37.000Z"
+        updatedAt: ""
+      - title: 设备大屏-填报系统-测试环境
+        url: http://172.20.37.242:30033/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-23T08:08:56.000Z"
+        updatedAt: ""
+      - title: 设备大屏前端-测试环境
+        url: http://172.20.33.148:10976/#/communication
+        tags: []
+        desc: ""
+        addedAt: "2024-03-04T09:56:31.000Z"
+        updatedAt: ""
+      - title: 生产环境-设备大屏填报后台
+        url: http://172.20.32.116:30004/login?redirect=/manage-module/equiInfoTable
+        tags: []
+        desc: ""
+        addedAt: "2024-04-19T07:04:52.000Z"
+        updatedAt: ""
+      - title: Nacos-维保大屏
+        url: http://172.20.33.139:8848/nacos/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-04-19T07:09:00.000Z"
+        updatedAt: ""
+      - title: 生产环境-生产大屏填报后台
+        url: http://172.20.32.116:30003/login?redirect=/screen/cycleTasks
+        tags: []
+        desc: ""
+        addedAt: "2024-04-19T07:52:43.000Z"
+        updatedAt: ""
+      - title: 任务调度中心
+        url: http://172.20.33.149:7009/xxl-job/toLogin
+        tags: []
+        desc: ""
+        addedAt: "2024-08-27T06:21:55.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 安全漏洞修复资料
+    items:
+      - title: 安全合规之CVE-2016-2183-CSDN博客
+        url: >-
+          https://ericzhong.blog.csdn.net/article/details/129235390?spm=1001.2101.3001.6650.18&utm_medium=distribute.pc_relevant.none-task-blog-2~default~BlogCommendFromBaidu~Rate-18-129235390-blog-131723294.235%5Ev43%5Epc_blog_bottom_relevance_base6&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2~default~BlogCommendFromBaidu~Rate-18-129235390-blog-131723294.235%5Ev43%5Epc_blog_bottom_relevance_base6&utm_relevant_index=20
+        tags: []
+        desc: ""
+        addedAt: "2024-04-03T03:11:04.000Z"
+        updatedAt: ""
+      - title: 安全合规之CVE-2016-2183-CSDN博客
+        url: >-
+          https://ericzhong.blog.csdn.net/article/details/129235390?spm=1001.2101.3001.6650.18&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-18-129235390-blog-131723294.235%5Ev43%5Epc_blog_bottom_relevance_base6&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-18-129235390-blog-131723294.235%5Ev43%5Epc_blog_bottom_relevance_base6&utm_relevant_index=20
+        tags: []
+        desc: ""
+        addedAt: "2024-04-03T03:12:01.000Z"
+        updatedAt: ""
+      - title: 1-安装教程 - 各平台安装nmap - 听雨危楼 - 博客园
+        url: https://www.cnblogs.com/Neeo/articles/14105924.html
+        tags: []
+        desc: ""
+        addedAt: "2024-04-03T03:12:24.000Z"
+        updatedAt: ""
+      - title: 阿里云漏洞库
+        url: https://avd.aliyun.com/detail?id=AVD-2021-35624
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T01:11:03.000Z"
+        updatedAt: ""
+      - title: Ubuntu 20 手动编译安装 OpenSSH 9.6p1（最新版） - 掘金
+        url: https://juejin.cn/post/7342512113171726348
+        tags: []
+        desc: ""
+        addedAt: "2024-05-22T15:21:04.000Z"
+        updatedAt: ""
+      - title: 在Ubuntu本地下载软件包并递归下载其所有依赖包_apt-get install --download-only-CSDN博客
+        url: https://blog.csdn.net/zgp210317/article/details/120586189
+        tags: []
+        desc: ""
+        addedAt: "2024-05-28T09:39:48.000Z"
+        updatedAt: ""
+      - title: "Ubuntu: 软件安装包及依赖包下载 (.deb文件）-腾讯云开发者社区-腾讯云"
+        url: https://cloud.tencent.com/developer/article/2297972
+        tags: []
+        desc: ""
+        addedAt: "2024-05-28T09:40:24.000Z"
+        updatedAt: ""
+      - title: Ubuntu20.04升级openssh_ubuntu升级openssh-CSDN博客
+        url: https://blog.csdn.net/weixin_44293618/article/details/128096741
+        tags: []
+        desc: ""
+        addedAt: "2024-05-28T09:42:57.000Z"
+        updatedAt: ""
+      - title: 8. apt及yum包管理工具 — [野火]Linux基础与应用开发实战指南——基于STM32MP157开发板 文档
+        url: >-
+          https://doc.embedfire.com/linux/stm32mp1/linux_base/zh/latest/linux_basis/software_package/software_package.html
+        tags: []
+        desc: ""
+        addedAt: "2024-05-28T12:09:34.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 资源相关
+    items:
+      - title: 图库
+        url: http://www.mrenbaike.net/tuku/
+        tags: []
+        desc: ""
+        addedAt: "2020-08-30T14:33:21.000Z"
+        updatedAt: ""
+      - title: 题库 - 力扣 (LeetCode) 全球极客挚爱的技术成长平台
+        url: https://leetcode-cn.com/problemset/all/
+        tags: []
+        desc: ""
+        addedAt: "2020-12-14T08:35:41.000Z"
+        updatedAt: ""
+      - title: 资源导航 - 不死鸟 - 分享为王官网
+        url: https://iui.su/909/
+        tags: []
+        desc: ""
+        addedAt: "2022-05-19T13:45:50.000Z"
+        updatedAt: ""
+      - title: Engineering
+        url: https://blog.twitter.com/engineering/en_us.html
+        tags: []
+        desc: ""
+        addedAt: "2020-03-12T07:04:18.000Z"
+        updatedAt: ""
+      - title: 即时通讯网 - 即时通讯开发者社区!
+        url: http://www.52im.net/
+        tags: []
+        desc: ""
+        addedAt: "2020-04-28T06:20:08.000Z"
+        updatedAt: ""
+      - title: Learn Anything
+        url: https://learn-anything.xyz/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-04T07:44:38.000Z"
+        updatedAt: ""
+      - title: cheat.sh/:firstpage
+        url: https://cheat.sh/
+        tags: []
+        desc: ""
+        addedAt: "2019-03-08T02:50:31.000Z"
+        updatedAt: ""
+      - title: CODELF
+        url: https://unbug.github.io/codelf/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-01T09:41:51.000Z"
+        updatedAt: ""
+      - title: MikuTools - 一个轻量的工具集合
+        url: https://miku.tools/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-02T02:41:19.000Z"
+        updatedAt: ""
+      - title: 倾城之链
+        url: https://nicelinks.site/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-09T09:22:16.000Z"
+        updatedAt: ""
+      - title: 今日掘金
+        url: http://zy2071.com/Fun/todayJueJin.html
+        tags: []
+        desc: ""
+        addedAt: "2019-05-09T09:25:53.000Z"
+        updatedAt: ""
+      - title: Kindle电子书分享网
+        url: https://kindle.51nazhun.pub/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-13T01:14:59.000Z"
+        updatedAt: ""
+      - title: 独立 blog 订阅列表 by 利器 liqi.io
+        url: https://www.notion.so/blog-by-liqi-io-4bdf37d4fb3443b4b6dbed8317450307
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T03:17:44.000Z"
+        updatedAt: ""
+      - title: 一个工具箱 - 好用的在线工具都在这里！
+        url: http://www.atoolbox.net/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-17T06:27:35.000Z"
+        updatedAt: ""
+      - title: 新趣集 - xinquji.com - 一起发现有趣的新产品
+        url: https://xinquji.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-05-30T06:27:52.000Z"
+        updatedAt: ""
+      - title: 找到AI - 找到你喜爱的作品
+        url: https://zhaodao.ai/
+        tags: []
+        desc: ""
+        addedAt: "2019-06-12T01:37:43.000Z"
+        updatedAt: ""
+      - title: CTOLib码库
+        url: https://www.ctolib.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-06-13T12:53:23.000Z"
+        updatedAt: ""
+      - title: DogeDoge 多吉搜索 — 不追踪，不误导
+        url: https://dogedoge.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-06-15T03:33:47.000Z"
+        updatedAt: ""
+      - title: 今日热榜
+        url: https://tophub.today/
+        tags: []
+        desc: ""
+        addedAt: "2019-07-09T01:45:07.000Z"
+        updatedAt: ""
+      - title: ToolFK-程序员开发工具大全 在线小工具网站
+        url: https://www.toolfk.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-07-11T07:56:05.000Z"
+        updatedAt: ""
+      - title: 在线工具 - OKTools
+        url: https://oktools.net/
+        tags: []
+        desc: ""
+        addedAt: "2019-08-02T12:42:29.000Z"
+        updatedAt: ""
+      - title: Oh My RSS - 这才是我要的RSS
+        url: https://ohmyrss.com/#!
+        tags: []
+        desc: ""
+        addedAt: "2019-09-03T04:35:06.000Z"
+        updatedAt: ""
+      - title: 更新内容[小书匠]
+        url: http://markdown.xiaoshujiang.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-09-03T04:39:23.000Z"
+        updatedAt: ""
+      - title: Java 开发中常用的网站地址 - 沐小悠 - 博客园
+        url: https://www.cnblogs.com/cnjavahome/p/9090815.html
+        tags: []
+        desc: ""
+        addedAt: "2019-12-02T13:27:06.000Z"
+        updatedAt: ""
+      - title: 什么值得买 | 分享每一种值
+        url: https://www.smzdm.com/
+        tags: []
+        desc: ""
+        addedAt: "2021-12-10T02:04:48.000Z"
+        updatedAt: ""
+      - title: 情报笔记 · 语雀
+        url: https://www.yuque.com/lxghost/soc
+        tags: []
+        desc: ""
+        addedAt: "2019-02-27T10:49:36.000Z"
+        updatedAt: ""
+      - title: coderplanets home社区
+        url: https://coderplanets.com/home/posts
+        tags: []
+        desc: ""
+        addedAt: "2019-03-11T12:25:43.000Z"
+        updatedAt: ""
+      - title: 薛信的资料室
+        url: http://xuexinxs.ys168.com/
+        tags: []
+        desc: ""
+        addedAt: "2021-01-26T04:55:29.000Z"
+        updatedAt: ""
+      - title: 鱼塘热榜
+        url: https://mo.fish/
+        tags: []
+        desc: ""
+        addedAt: "2021-01-26T05:07:41.000Z"
+        updatedAt: ""
+      - title: 今日热榜
+        url: https://tophub.today/c/tech
+        tags: []
+        desc: ""
+        addedAt: "2021-01-27T01:30:39.000Z"
+        updatedAt: ""
+      - title: 创造者日报 - 每天发现有趣的产品
+        url: https://creatorsdaily.com/
+        tags: []
+        desc: ""
+        addedAt: "2021-01-27T04:53:16.000Z"
+        updatedAt: ""
+      - title: 马克喵-获取最新MAC破解软件
+        url: https://www.macat.vip/
+        tags: []
+        desc: ""
+        addedAt: "2021-01-28T02:01:13.000Z"
+        updatedAt: ""
+      - title: 发现有趣的东西 - 不死鸟 - 分享为王官网
+        url: https://iao.su/3093/
+        tags: []
+        desc: ""
+        addedAt: "2021-03-12T06:35:58.000Z"
+        updatedAt: ""
+      - title: 不死鸟 - 分享为王官网
+        url: https://iui.su/
+        tags: []
+        desc: ""
+        addedAt: "2023-01-26T14:16:48.000Z"
+        updatedAt: ""
+      - title: irssi - Official Image | Docker Hub
+        url: https://hub.docker.com/_/irssi/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-23T02:06:34.000Z"
+        updatedAt: ""
+      - title: 音乐台
+        url: https://res.dolyw.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-02-24T07:40:45.000Z"
+        updatedAt: ""
+      - title: 首页 | 小莫的网盘
+        url: https://pan.aoe.top/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-11T01:08:47.000Z"
+        updatedAt: ""
+      - title: Revincx Cloud 3.4
+        url: https://cloud.revincx.icu/zh-CN/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-11T01:13:38.000Z"
+        updatedAt: ""
+      - title: uTools官网 - 新一代效率工具平台
+        url: https://u.tools/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-12T11:51:20.000Z"
+        updatedAt: ""
+      - title: MSDN, 我告诉你 - 做一个安静的工具站
+        url: https://msdn.itellyou.cn/
+        tags: []
+        desc: ""
+        addedAt: "2023-04-17T03:46:40.000Z"
+        updatedAt: ""
+      - title: "phodal/toolbox: Phodal's Toolbox"
+        url: https://github.com/phodal/toolbox
+        tags: []
+        desc: ""
+        addedAt: "2023-04-23T05:29:33.000Z"
+        updatedAt: ""
+      - title: (1 封私信 / 21 条消息) 作为程序员的你，常用的工具软件有哪些？ - 知乎
+        url: https://www.zhihu.com/question/22867411
+        tags: []
+        desc: ""
+        addedAt: "2023-04-23T05:29:46.000Z"
+        updatedAt: ""
+      - title: "Obsidian 的 PC 端同步方案，无代码搞定 Git 同步 - #UNTAG"
+        url: https://utgd.net/article/9642
+        tags: []
+        desc: ""
+        addedAt: "2023-04-25T05:46:43.000Z"
+        updatedAt: ""
+      - title: Obsidian中文教程 - Obsidian Publish
+        url: https://publish.obsidian.md/chinesehelp/Share+as+gist%EF%BC%88%E5%8F%91%E5%B8%83%E6%8F%92%E4%BB%B6%EF%BC%89
+        tags: []
+        desc: ""
+        addedAt: "2023-04-26T04:58:02.000Z"
+        updatedAt: ""
+      - title: >-
+          ChatV: Obsidian，可能是最适合做个人知识库的软件 —— 备注：本帖将持续更新。有需要的即友，可转发或收藏，便于查看更新。 —— 配置好的 Obsidian，与刚开始接触的
+          Obsidian，看起来完全像两个不同的东西。 刚开始用的时候，我不禁疑惑：就这？网上很多人称赞，但我觉得这不就一 Markdown 编辑器吗，连 Typora 都不如。 但是 - 即刻
+        url: https://web.okjike.com/originalPost/6317dd9989e1f3feb56f30b2
+        tags: []
+        desc: ""
+        addedAt: "2023-04-26T05:01:58.000Z"
+        updatedAt: ""
+      - title: JEECG官方网站 - 基于BPM的低代码开发平台
+        url: http://jeecg.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-08T06:24:14.000Z"
+        updatedAt: ""
+      - title: 超详细Windows10/Windows11 子系统（WSL2）安装Ubuntu20.04（带桌面环境）_wsl桌面环境_user-zhaowei的博客-CSDN博客
+        url: https://blog.csdn.net/weixin_44301630/article/details/122390018
+        tags: []
+        desc: ""
+        addedAt: "2023-05-09T08:46:25.000Z"
+        updatedAt: ""
+      - title: BoHolder的网站：博客，小玩意及其他
+        url: https://boholder.github.io/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-10T01:17:14.000Z"
+        updatedAt: ""
+      - title: ImageMagick – Download
+        url: https://imagemagick.org/script/download.php
+        tags: []
+        desc: ""
+        addedAt: "2023-05-10T06:34:00.000Z"
+        updatedAt: ""
+      - title: 分享个人网盘AList资源站集合 - 哔哩哔哩
+        url: https://www.bilibili.com/read/cv23374971/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-30T12:00:17.000Z"
+        updatedAt: ""
+      - title: Widgets for Awesome WM
+        url: http://pavelmakhov.com/awesome-wm-widgets/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-13T02:12:58.000Z"
+        updatedAt: ""
+      - title: NOISE&资源库
+        url: https://www.noiseyp.top/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-19T07:25:05.000Z"
+        updatedAt: ""
+      - title: Flatpak—the future of application distribution
+        url: https://flatpak.org/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-23T01:20:58.000Z"
+        updatedAt: ""
+      - title: fzf模糊搜索神器的安装和使用 | 学习总结
+        url: https://www.liuvv.com/p/a0700771.html
+        tags: []
+        desc: ""
+        addedAt: "2023-05-23T05:19:53.000Z"
+        updatedAt: ""
+      - title: 旧版 WSL 的手动安装步骤 | Microsoft Learn
+        url: https://learn.microsoft.com/zh-cn/windows/wsl/install-manual#downloading-distributions
+        tags: []
+        desc: ""
+        addedAt: "2023-05-25T08:38:04.000Z"
+        updatedAt: ""
+      - title: 小众技术工具库 | 专注分享实用软件和精品网站
+        url: https://www.xiaozhongjishu.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-05-29T03:06:03.000Z"
+        updatedAt: ""
+      - title: 史上最全vscode配置使用教程 - 知乎
+        url: https://zhuanlan.zhihu.com/p/113222681
+        tags: []
+        desc: ""
+        addedAt: "2023-05-29T04:59:58.000Z"
+        updatedAt: ""
+      - title: 对不起了，网易云！解锁全部歌曲！ | 小众技术工具库
+        url: https://www.xiaozhongjishu.com/%e7%94%b5%e8%84%91%e8%bd%af%e4%bb%b6/851.html
+        tags: []
+        desc: ""
+        addedAt: "2023-05-31T00:58:08.000Z"
+        updatedAt: ""
+      - title: Markdown 入门参考
+        url: http://xianbai.me/learn-md/
+        tags: []
+        desc: ""
+        addedAt: "2020-10-29T07:18:58.000Z"
+        updatedAt: ""
+      - title: Herowand Editor
+        url: https://editor.herowand.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-06-09T01:49:46.000Z"
+        updatedAt: ""
+      - title: ffmpeg.dll was not found
+        url: https://blog.pcrisk.com/windows/13743-ffmpeg-dll-not-found
+        tags: []
+        desc: ""
+        addedAt: "2023-06-26T04:51:50.000Z"
+        updatedAt: ""
+      - title: 分类 无损音乐 下的文章 - 天意小站
+        url: https://jinglei.eu.org/index.php/category/wusun/
+        tags: []
+        desc: ""
+        addedAt: "2023-07-22T01:44:14.000Z"
+        updatedAt: ""
+      - title: oracle.com passwords - BugMeNot.
+        url: https://bugmenot.com/view/oracle.com
+        tags: []
+        desc: ""
+        addedAt: "2023-08-01T00:44:30.000Z"
+        updatedAt: ""
+      - title: Jimmy Song - 专注于探索后 Kubernetes 时代的云原生新范式
+        url: https://jimmysong.io/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-04T05:38:23.000Z"
+        updatedAt: ""
+      - title: HelloWindows.cn - 精校 完整 极致 Windows系统下载仓储站
+        url: https://www.hellowindows.cn/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T14:36:33.000Z"
+        updatedAt: ""
+      - title: Windows 10 22H2 - MSDN - 山己几子木
+        url: https://msdn.sjjzm.com/win10.html
+        tags: []
+        desc: ""
+        addedAt: "2023-08-11T14:38:05.000Z"
+        updatedAt: ""
+      - title: 学习笔记 - 听雨危楼 - 博客园
+        url: https://www.cnblogs.com/Neeo/p/10864123.html#docker
+        tags: []
+        desc: ""
+        addedAt: "2023-08-23T14:19:48.000Z"
+        updatedAt: ""
+      - title: 国风中文网-网易文学旗下网站
+        url: http://guofeng.yuedu.163.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-08T00:35:22.000Z"
+        updatedAt: ""
+      - title: JOJO
+        url: https://jiohub.top/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-28T16:25:07.000Z"
+        updatedAt: ""
+      - title: Arley's Drive
+        url: https://pan.arley.cn/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-28T17:03:52.000Z"
+        updatedAt: ""
+      - title: 主页 | 下载中心
+        url: https://pan.hxft.xyz/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-28T17:11:15.000Z"
+        updatedAt: ""
+      - title: 主页 | 一个小站的 AList
+        url: https://alist.ygxz.xyz/
+        tags: []
+        desc: ""
+        addedAt: "2023-09-28T17:15:49.000Z"
+        updatedAt: ""
+      - title: 咕嘟博客 – 以沸腾的热情拥抱生活
+        url: https://www.boilog.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-15T07:35:43.000Z"
+        updatedAt: ""
+      - title: 知轩藏书-藏尽网络中最好的精校小说
+        url: https://zxcs.zip/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-16T15:39:12.000Z"
+        updatedAt: ""
+      - title: WSL2 搭建 Windows 更好用的前端开发环境 | Arthur Wang
+        url: https://codec.wang/blog/setup-wsl-for-frontend
+        tags: []
+        desc: ""
+        addedAt: "2024-02-17T04:01:53.000Z"
+        updatedAt: ""
+      - title: 子勰常用开发工具
+        url: https://cdn.bihe0832.com/tools/index.html
+        tags: []
+        desc: ""
+        addedAt: "2024-02-23T07:16:23.000Z"
+        updatedAt: ""
+      - title: 主页 | 小雅的分类 Alist
+        url: https://alist.xiaoya.pro/
+        tags: []
+        desc: ""
+        addedAt: "2024-03-16T03:34:31.000Z"
+        updatedAt: ""
+      - title: Alist
+        url: https://al.chirmyram.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-03-22T15:19:25.000Z"
+        updatedAt: ""
+      - title: 主页 | 萤火虫资源站
+        url: https://www.yhcres.top/
+        tags: []
+        desc: ""
+        addedAt: "2024-03-22T15:24:21.000Z"
+        updatedAt: ""
+      - title: 掌机游戏 | OldmanEmu
+        url: https://www.oldmantvg.net/%E6%8E%8C%E6%9C%BA%E6%B8%B8%E6%88%8F
+        tags: []
+        desc: ""
+        addedAt: "2024-04-24T05:03:23.000Z"
+        updatedAt: ""
+      - title: 能哥网
+        url: https://nenge.net/emulator/helppage/#BIOS
+        tags: []
+        desc: ""
+        addedAt: "2024-05-10T15:21:10.000Z"
+        updatedAt: ""
+      - title: Github - 梦逸灵箭
+        url: https://www.program-er.com/index.php/github.html
+        tags: []
+        desc: ""
+        addedAt: "2024-10-23T01:36:28.000Z"
+        updatedAt: ""
+      - title: Thoughts
+        url: https://thoughts.teambition.com/share/63b2e009b43f9500415ddac8
+        tags: []
+        desc: ""
+        addedAt: "2024-12-21T15:23:05.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 破解相关
+    items:
+      - title: typora下载和破解（仅供学习）-阿里云开发者社区
+        url: https://developer.aliyun.com/article/944676
+        tags: []
+        desc: ""
+        addedAt: "2023-05-12T05:41:53.000Z"
+        updatedAt: ""
+      - title: sublime text 4143 license key
+        url: https://gist.github.com/opastorello/4d494d627ec9012367028c89cb7a1945
+        tags: []
+        desc: ""
+        addedAt: "2023-05-12T05:43:02.000Z"
+        updatedAt: ""
+      - title: WinRAR去广告：只需六步，教你去除WinRAR的广告_寒泉Hq的博客-CSDN博客
+        url: https://blog.csdn.net/sinat_42483341/article/details/110914243
+        tags: []
+        desc: ""
+        addedAt: "2023-05-12T05:43:41.000Z"
+        updatedAt: ""
+      - title: Navicat Premium 16 下载与安装破解教程（详细教程） | Java 技术论坛
+        url: https://learnku.com/articles/67706
+        tags: []
+        desc: ""
+        addedAt: "2023-05-22T02:55:13.000Z"
+        updatedAt: ""
+      - title: IntelliJ IDEA 2023.1.2激活破解图文教程（亲测有用，永久激活） - 异常教程
+        url: https://www.exception.site/essay/idea-reset-eval
+        tags: []
+        desc: ""
+        addedAt: "2023-05-22T05:43:33.000Z"
+        updatedAt: ""
+      - title: Pycharm 2023 年最新激活码、破解教程，亲测有用，永久有效 - 程序员徐公 - 博客园
+        url: https://www.cnblogs.com/gdutxiaoxu/p/17098362.html
+        tags: []
+        desc: ""
+        addedAt: "2023-05-24T00:51:36.000Z"
+        updatedAt: ""
+      - title: 如何在 Windows 11 Home 中启用 Hyper-V - 知乎
+        url: https://zhuanlan.zhihu.com/p/558063980
+        tags: []
+        desc: ""
+        addedAt: "2023-06-08T01:48:54.000Z"
+        updatedAt: ""
+      - title: 让 WSL2 使用桥接网络 - 知乎
+        url: https://zhuanlan.zhihu.com/p/488442403
+        tags: []
+        desc: ""
+        addedAt: "2023-06-08T06:49:15.000Z"
+        updatedAt: ""
+      - title: wsl linux无法访问网络 - 简书
+        url: https://www.jianshu.com/p/2b5f850f9e49
+        tags: []
+        desc: ""
+        addedAt: "2023-06-08T08:52:22.000Z"
+        updatedAt: ""
+      - title: XMind 2024(创建思维导图) v24.04.10311 中文破解版-绿软小站
+        url: https://www.gndown.com/7569.html
+        tags: []
+        desc: ""
+        addedAt: "2024-07-21T07:51:54.000Z"
+        updatedAt: ""
+      - title: 学习笔记393—SQLyog Ultimate 破解版安装教程（附证书秘钥注册码） - 何弈 - 博客园
+        url: https://www.cnblogs.com/hechangchun/p/17304059.html
+        tags: []
+        desc: ""
+        addedAt: "2024-10-19T13:17:33.000Z"
+        updatedAt: ""
+      - title: FastStone Capture注册破解码 - LiuYanYGZ - 博客园
+        url: https://www.cnblogs.com/LiuYanYGZ/p/16839503.html
+        tags: []
+        desc: ""
+        addedAt: "2024-10-31T07:03:56.000Z"
+        updatedAt: ""
+      - title: 适用于 Windows Server 和 Windows 的密钥管理服务 (KMS) 客户端激活和产品密钥 | Microsoft Learn
+        url: >-
+          https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys?tabs=server2022%2Cwindows1110ltsc%2Cversion1803%2Cwindows81
+        tags: []
+        desc: ""
+        addedAt: "2024-12-19T15:51:21.000Z"
+        updatedAt: ""
+      - title: Sublime Text 激活注册方法(同步更新：V4200 2025.05.21)_sublime text 4200-CSDN博客
+        url: https://blog.csdn.net/wangzhizhuo/article/details/149746502
+        tags: []
+        desc: ""
+        addedAt: "2026-01-28T07:52:33.000Z"
+        updatedAt: ""
+      - title: mac sublime 避免打开文件时新建窗口_mac使用subline打开文件每次都会新开一个窗口-CSDN博客
+        url: https://blog.csdn.net/yang_zzu/article/details/115787049
+        tags: []
+        desc: ""
+        addedAt: "2026-01-28T07:55:44.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 大数据中心后台
+    items:
+      - title: Nacos-施工生产
+        url: http://172.20.32.32:30000/nacos/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-12-06T03:35:32.000Z"
+        updatedAt: ""
+      - title: 微服务平台-测试
+        url: http://172.20.37.242:30000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-10-09T09:34:28.000Z"
+        updatedAt: ""
+      - title: 微服务平台2.0-生产环境
+        url: http://172.20.32.229:32000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-01-30T00:56:40.000Z"
+        updatedAt: ""
+      - title: KubePi-大数据中心
+        url: http://172.20.37.231/kubepi/login?redirect=%2F
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T10:06:53.000Z"
+        updatedAt: ""
+      - title: kubepi-生产环境
+        url: http://172.20.32.228:888/kubepi
+        tags: []
+        desc: ""
+        addedAt: "2024-03-25T06:10:50.000Z"
+        updatedAt: ""
+      - title: 空间地理信息运维管理系统
+        url: http://172.20.32.247/user/login
+        tags: []
+        desc: ""
+        addedAt: "2023-08-03T08:31:53.000Z"
+        updatedAt: ""
+      - title: Nacos
+        url: http://172.20.37.11:8087/nacos/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-02-23T00:51:47.000Z"
+        updatedAt: ""
+      - title: Nacos-大数据中心
+        url: http://172.20.37.12:8848/nacos/#/configurationManagement?dataId=&group=&appName=&namespace=&pageSize=&pageNo=
+        tags: []
+        desc: ""
+        addedAt: "2023-08-01T07:06:20.000Z"
+        updatedAt: ""
+      - title: Jenkins-大数据中心环境
+        url: http://172.20.37.231:8888/
+        tags: []
+        desc: ""
+        addedAt: "2023-10-11T02:03:15.000Z"
+        updatedAt: ""
+      - title: 堡垒机-172.20.22.17
+        url: https://172.20.22.17/#/oCRXZgkPM0NTa9ADLfjQWA6BnFeEF7a4
+        tags: []
+        desc: ""
+        addedAt: "2023-10-11T02:00:01.000Z"
+        updatedAt: ""
+      - title: 生产环境-统一管理后台
+        url: http://172.20.32.229:30000/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-10-26T08:05:34.000Z"
+        updatedAt: ""
+      - title: 协同平台--上海申通地铁集团有限公司企业管理平台
+        url: http://172.20.31.82/#/managementSystem/facilities
+        tags: []
+        desc: ""
+        addedAt: "2023-11-03T09:54:12.000Z"
+        updatedAt: ""
+      - title: 222.66.139.84-监护办外网地址
+        url: http://222.66.139.84/
+        tags: []
+        desc: ""
+        addedAt: "2023-11-06T02:04:27.000Z"
+        updatedAt: ""
+      - title: Nacos-大数据中心-pm
+        url: http://172.20.32.115:8848/nacos/#/configurationManagement?dataId=&group=&appName=&namespace=&pageSize=&pageNo=
+        tags: []
+        desc: ""
+        addedAt: "2023-11-06T07:33:04.000Z"
+        updatedAt: ""
+      - title: 微服务2.0管理平台
+        url: http://172.20.37.241:30000/#/workbenches/adminClusterStatus
+        tags: []
+        desc: ""
+        addedAt: "2023-11-29T03:17:11.000Z"
+        updatedAt: ""
+      - title: 微服务平台-统一管理后台（大数据中心）
+        url: http://172.20.37.220/#/login
+        tags: []
+        desc: ""
+        addedAt: "2023-07-31T09:20:14.000Z"
+        updatedAt: ""
+      - title: KIFT-网盘
+        url: http://172.20.41.71:9111/
+        tags: []
+        desc: ""
+        addedAt: "2024-02-07T04:53:27.000Z"
+        updatedAt: ""
+      - title: Hue - Editor
+        url: http://172.20.60.3:8889/hue/editor/?type=impala
+        tags: []
+        desc: ""
+        addedAt: "2024-04-29T04:25:09.000Z"
+        updatedAt: ""
+      - title: uatNexus
+        url: http://172.20.37.230:81/
+        tags: []
+        desc: ""
+        addedAt: "2024-11-26T08:01:09.000Z"
+        updatedAt: ""
+      - title: 数据中心智慧运维管理平台
+        url: https://172.20.37.2/#/myHome/businessPortrait
+        tags: []
+        desc: ""
+        addedAt: "2024-11-30T18:38:53.000Z"
+        updatedAt: ""
+      - title: Elastic
+        url: http://172.20.32.226:8868/login?next=%2F
+        tags: []
+        desc: ""
+        addedAt: "2024-11-19T01:27:58.000Z"
+        updatedAt: ""
+      - title: Grafana-施工
+        url: http://172.20.31.235:9000/login
+        tags: []
+        desc: ""
+        addedAt: "2025-06-18T02:58:24.000Z"
+        updatedAt: ""
+      - title: Nacos-故障生产
+        url: http://172.20.32.73:8007/nacos/#/configurationManagement?dataId=&group=&appName=&namespace=&pageSize=&pageNo=
+        tags: []
+        desc: ""
+        addedAt: "2025-06-18T06:30:09.000Z"
+        updatedAt: ""
+      - title: 统一接口管理服务
+        url: http://172.20.33.227:8080/restcloud/admin/login
+        tags: []
+        desc: ""
+        addedAt: "2025-08-12T01:10:14.000Z"
+        updatedAt: ""
+      - title: 亿美软通-短信接口
+        url: https://www.b2m.cn/static/doc/sms/onlysms_or.html
+        tags: []
+        desc: ""
+        addedAt: "2025-10-21T09:52:44.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 大数据中心环境（代）
+    items:
+      - title: KubePi-生产-proxy
+        url: http://172.20.37.27:8288/kubepi/clusters
+        tags: []
+        desc: ""
+        addedAt: "2024-10-11T03:42:49.000Z"
+        updatedAt: ""
+      - title: 大数据中心-生产环境微服务
+        url: http://172.20.37.27:8200/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-08-29T11:35:35.000Z"
+        updatedAt: ""
+      - title: KubePi-uat-proxy
+        url: http://172.20.37.27:8019/kubepi/dashboard/dashboard?cluster=metro-test
+        tags: []
+        desc: ""
+        addedAt: "2024-10-10T07:11:02.000Z"
+        updatedAt: ""
+      - title: Nacos-uat
+        url: http://172.20.37.28:8488/uat/#/login
+        tags: []
+        desc: ""
+        addedAt: "2024-10-18T11:28:46.000Z"
+        updatedAt: ""
+      - title: Nginx Proxy Manager-施工测试环境
+        url: http://172.20.37.29:8081/settings
+        tags: []
+        desc: ""
+        addedAt: "2025-02-08T01:39:43.000Z"
+        updatedAt: ""
+      - title: Nginx Proxy Manager-37.12
+        url: http://172.20.37.12:8081/nginx/stream
+        tags: []
+        desc: ""
+        addedAt: "2025-01-07T05:23:47.000Z"
+        updatedAt: ""
+      - title: Nacos-故障生产
+        url: http://172.20.37.12:8811/nacos/#/login
+        tags: []
+        desc: ""
+        addedAt: "2025-01-07T05:39:28.000Z"
+        updatedAt: ""
+      - title: Nacos-大屏-生产
+        url: http://172.20.37.12:8826/nacos/#/configurationManagement?dataId=&group=&appName=&namespace=&pageSize=&pageNo=
+        tags: []
+        desc: ""
+        addedAt: "2025-01-20T02:05:37.000Z"
+        updatedAt: ""
+      - title: 施工项目UAT环境druid监控管理页面
+        url: http://172.20.37.242:30044/
+        tags: []
+        desc: ""
+        addedAt: "2025-01-20T06:36:18.000Z"
+        updatedAt: ""
+      - title: RestCloud API混合集成中台
+        url: http://172.20.37.12:8820/
+        tags: []
+        desc: ""
+        addedAt: "2025-01-30T13:42:33.000Z"
+        updatedAt: ""
+      - title: SkyWalking-UAT
+        url: http://172.20.37.242:30045/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-08T01:11:31.000Z"
+        updatedAt: ""
+      - title: S3存储-故障
+        url: https://172.20.37.29:8801/#/keeper/storagePool
+        tags: []
+        desc: ""
+        addedAt: "2025-02-13T04:45:36.000Z"
+        updatedAt: ""
+      - title: Nexus-uat
+        url: http://172.20.37.12:8810/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-13T08:49:22.000Z"
+        updatedAt: ""
+      - title: CMAK-kafka工具-施工生产
+        url: http://172.20.37.29:8803/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-28T09:23:02.000Z"
+        updatedAt: ""
+      - title: 计划数据查询系统
+        url: http://172.20.37.28:9000/query.html
+        tags: []
+        desc: ""
+        addedAt: "2025-03-12T07:22:41.000Z"
+        updatedAt: ""
+      - title: 服务器监控数据可视化
+        url: http://172.20.37.28:9000/server.html
+        tags: []
+        desc: ""
+        addedAt: "2025-03-13T08:47:46.000Z"
+        updatedAt: ""
+      - title: 资源数据查询
+        url: http://172.20.37.28:9000/resource.html
+        tags: []
+        desc: ""
+        addedAt: "2025-04-12T16:52:06.000Z"
+        updatedAt: ""
+      - title: Elastic
+        url: http://172.20.37.28:8868/login?next=%2F
+        tags: []
+        desc: ""
+        addedAt: "2025-04-21T01:57:25.000Z"
+        updatedAt: ""
+      - title: Node Exporter Dashboard - 仪表板 - Grafana
+        url: http://172.20.37.29:8816/d/StarsL-TenSunS-node/node-exporter-dashboard?orgId=1&refresh=30s
+        tags: []
+        desc: ""
+        addedAt: "2025-04-24T01:00:00.000Z"
+        updatedAt: ""
+      - title: Yearning-生产
+        url: http://172.20.37.29:8817/#/login
+        tags: []
+        desc: ""
+        addedAt: "2025-04-21T06:46:51.000Z"
+        updatedAt: ""
+      - title: 施工管理系统 - 数据权限管理
+        url: http://172.20.32.32:30002/basicData/system/authManagement
+        tags: []
+        desc: ""
+        addedAt: "2025-04-26T03:48:02.000Z"
+        updatedAt: ""
+      - title: 在线API-basicinfo
+        url: http://172.20.32.32:30002/admin-api/basicinfo-server/basicinfo/converter-api.html#/404
+        tags: []
+        desc: ""
+        addedAt: "2025-04-28T09:14:21.000Z"
+        updatedAt: ""
+      - title: 计划数据查询系统-本地
+        url: file:///D:/workspace/personal/server_monitor/plan_query/index.html
+        tags: []
+        desc: ""
+        addedAt: "2025-05-15T04:14:01.000Z"
+        updatedAt: ""
+      - title: Yearning-uat
+        url: http://172.20.37.28:8005/#/login
+        tags: []
+        desc: ""
+        addedAt: "2025-05-20T03:50:24.000Z"
+        updatedAt: ""
+      - title: 在线API-测试
+        url: http://192.168.100.28:40007/admin-api/basicinfo-server/basicinfo/converter-api.html#/home
+        tags: []
+        desc: ""
+        addedAt: "2025-06-12T11:04:06.000Z"
+        updatedAt: ""
+      - title: 生产计划数据查询
+        url: >-
+          http://172.20.32.32:30002/admin-api/external-server/external/plan/selectByPlanNo/api?authToken=876d02bb96626c3193903eb7b41b54f1&planNo=L2508112745
+        tags: []
+        desc: ""
+        addedAt: "2025-07-09T02:07:05.000Z"
+        updatedAt: ""
+      - title: Supermium Web Browser-xp兼容浏览器
+        url: https://win32subsystem.live/supermium/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-01T07:46:27.000Z"
+        updatedAt: ""
+      - title: 从0到1完全掌握 XSS - FreeBuf网络安全行业门户
+        url: https://www.freebuf.com/articles/web/334662.html
+        tags: []
+        desc: ""
+        addedAt: "2025-08-14T09:46:48.000Z"
+        updatedAt: ""
+      - title: Dashboard [Jenkins]-uat
+        url: http://172.20.37.29:8819/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-18T11:41:47.000Z"
+        updatedAt: ""
+      - title: drawio-个人服务
+        url: http://139.224.250.198:6002/
+        tags: []
+        desc: ""
+        addedAt: "2025-09-03T08:42:43.000Z"
+        updatedAt: ""
+      - title: PNG转ICO - 在线转换图标文件
+        url: https://www.aconvert.com/cn/icon/png-to-ico/
+        tags: []
+        desc: ""
+        addedAt: "2025-10-23T06:53:20.000Z"
+        updatedAt: ""
+      - title: 知识中心
+        url: https://docs.vastdata.com.cn/zh_CN
+        tags: []
+        desc: ""
+        addedAt: "2025-12-22T02:14:15.000Z"
+        updatedAt: ""
+      - title: "Discover: secdt-cm - Elastic"
+        url: >-
+          http://172.20.37.28:8868/app/discover#/view/68bc3620-e061-11f0-a235-370ee42dc005?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-15m,to:now))&_a=(columns:!(_source),filters:!(('$state':(store:appState),meta:(alias:!n,disabled:!f,index:d1bff940-2ac4-11ee-8c75-1f4be5e08cc4,key:namespace,negate:!f,params:(query:secdt-cm),type:phrase),query:(match_phrase:(namespace:secdt-cm)))),index:d1bff940-2ac4-11ee-8c75-1f4be5e08cc4,interval:auto,query:(language:kuery,query:''),sort:!())
+        tags: []
+        desc: ""
+        addedAt: "2025-12-24T00:42:35.000Z"
+        updatedAt: ""
+      - title: 施工在线用户列表
+        url: http://172.20.32.32:30002/admin-api/basicinfo-server/basicinfo/sse/getOnlineUserIds/api
+        tags: []
+        desc: ""
+        addedAt: "2026-01-06T10:12:11.000Z"
+        updatedAt: ""
+      - title: GitHub Copilot
+        url: https://github.com/copilot/c/4e35bfa5-383f-4faa-8e2a-c97a28b24582
+        tags: []
+        desc: ""
+        addedAt: "2026-03-03T14:01:13.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 继续教育资料
+    items:
+      - title: 上海人社-自助经办系统
+        url: https://zzjb.rsj.sh.gov.cn/portal-grjb-shrs/index
+        tags: []
+        desc: ""
+        addedAt: "2025-05-16T07:47:49.000Z"
+        updatedAt: ""
+      - title: 上海市专业技术人员继续教育公共服务平台
+        url: >-
+          https://shzj.zgzjzj.com/shlearn?cid=25198&ssotoken=0b4aaf6865e7b590025cd82c41b24e1be0a0f10cf0574353952c12354dce9d4028e08e1c680f61f27da2fb9ef99c1ae2abe661c314ed64f675584593802d6f5c02e42a21622936dc60234fb5b769d191
+        tags: []
+        desc: ""
+        addedAt: "2025-05-16T08:00:59.000Z"
+        updatedAt: ""
+      - title: 上海市专业技术人员继续教育公共服务平台
+        url: https://www.rsj.sh.gov.cn/jxjy/#/index
+        tags: []
+        desc: ""
+        addedAt: "2025-05-16T08:01:04.000Z"
+        updatedAt: ""
+      - title: 上海人才服务网-2025继续教育计划
+        url: https://www.shrc.com.cn/website/notice/detail/0f78c004894941ae8f669bcfa9e66043
+        tags: []
+        desc: ""
+        addedAt: "2025-05-16T08:01:08.000Z"
+        updatedAt: ""
+      - title: 湖北政务服务网
+        url: http://zwfw.hubei.gov.cn/
+        tags: []
+        desc: ""
+        addedAt: "2025-05-28T09:46:56.000Z"
+        updatedAt: ""
+      - title: 上海落户公示网
+        url: https://gongshi.shangwaves.cn/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-15T03:15:04.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 在线音乐
+    items:
+      - title: Music - 用音乐感染人心
+        url: https://music.immm.cn/
+        tags: []
+        desc: ""
+        addedAt: "2025-11-17T02:35:02.000Z"
+        updatedAt: ""
+      - title: "by Stinson 正在播放: Burn Up - Ru"
+        url: https://m.uzz.me/
+        tags: []
+        desc: ""
+        addedAt: "2025-11-17T05:42:29.000Z"
+        updatedAt: ""
+      - title: TVBox安卓影视盒子app - 不死鸟 - 分享为王官网
+        url: https://iui.su/175/
+        tags: []
+        desc: ""
+        addedAt: "2025-12-05T14:55:13.000Z"
+        updatedAt: ""
+      - title: 酸柠檬新标签页
+        url: https://somelemon.com/?ti=bs3532
+        tags: []
+        desc: ""
+        addedAt: "2025-12-05T14:59:48.000Z"
+        updatedAt: ""
+      - title: RSS_YES - 专业RSS订阅聚合平台 | YouTube频道订阅 | 新闻摘要
+        url: https://rssyes.com/
+        tags: []
+        desc: ""
+        addedAt: "2025-12-05T15:01:26.000Z"
+        updatedAt: ""
+      - title: 明日星 -
+        url: http://52fxw.top/
+        tags: []
+        desc: ""
+        addedAt: "2025-12-05T15:23:58.000Z"
+        updatedAt: ""
+      - title: 3.5T音乐资源分享！音乐合集、演唱会、歌手全部整理好了!! - 粉丝杂谈 飞牛私有云论坛 fnOS
+        url: https://club.fnnas.com/forum.php?mod=viewthread&tid=25472
+        tags: []
+        desc: ""
+        addedAt: "2025-12-28T05:05:39.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 华为云-gpaas
+    items:
+      - title: 云堡垒机
+        url: https://172.25.7.196/#/login
+        tags: []
+        desc: ""
+        addedAt: "2025-12-25T02:10:32.000Z"
+        updatedAt: ""
+      - title: 云堡垒机-2
+        url: https://172.29.199.254/#/login
+        tags: []
+        desc: ""
+        addedAt: "2025-12-25T02:13:07.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 书签栏
+    items:
+      - title: Inoreader - 仪表盘
+        url: https://www.inoreader.com/dashboard
+        tags: []
+        desc: ""
+        addedAt: "2023-06-01T00:45:47.000Z"
+        updatedAt: ""
+      - title: 中国科学技术大学测速网站
+        url: https://test.ustc.edu.cn/
+        tags: []
+        desc: ""
+        addedAt: "2025-10-09T15:54:39.000Z"
+        updatedAt: ""
+      - title: SpeedTest
+        url: http://static.iqiyi.com/ext/common/st.html
+        tags: []
+        desc: ""
+        addedAt: "2019-02-27T03:32:20.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 项目管理项目资料
+    items:
+      - title: 申电云项目-数据结构
+        url: https://www.yuque.com/andandeguanghui/hgnech
+        tags: []
+        desc: ""
+        addedAt: "2026-02-06T05:45:37.000Z"
+        updatedAt: ""
+      - title: 申电云项目-原型
+        url: >-
+          https://www.yuque.com/andandeguanghui/nuymon#%20%E9%82%80%E8%AF%B7%E4%BD%A0%E5%85%B1%E5%90%8C%E7%BC%96%E8%BE%91%E7%9F%A5%E8%AF%86%E5%BA%93%E3%80%8A%E7%94%B3%E7%94%B5%E4%BA%91%E9%A1%B9%E7%9B%AE-%E5%8E%9F%E5%9E%8B%E3%80%8B
+        tags: []
+        desc: ""
+        addedAt: "2026-02-06T05:45:41.000Z"
+        updatedAt: ""
+      - title: 申电云项目-图
+        url: >-
+          https://www.yuque.com/andandeguanghui/iddcrg#%20%E9%82%80%E8%AF%B7%E4%BD%A0%E5%85%B1%E5%90%8C%E7%BC%96%E8%BE%91%E7%9F%A5%E8%AF%86%E5%BA%93%E3%80%8A%E7%94%B3%E7%94%B5%E4%BA%91%E9%A1%B9%E7%9B%AE-%E5%9B%BE%E3%80%8B
+        tags: []
+        desc: ""
+        addedAt: "2026-02-06T05:45:47.000Z"
+        updatedAt: ""
+      - title: 模块内实体关系图
+        url: >-
+          https://www.yuque.com/andandeguanghui/iegqdn#%20%E9%82%80%E8%AF%B7%E4%BD%A0%E5%85%B1%E5%90%8C%E7%BC%96%E8%BE%91%E7%9F%A5%E8%AF%86%E5%BA%93%E3%80%8A%E6%A8%A1%E5%9D%97%E5%86%85%E5%AE%9E%E4%BD%93%E5%85%B3%E7%B3%BB%E5%9B%BE%E3%80%8B
+        tags: []
+        desc: ""
+        addedAt: "2026-02-06T05:45:51.000Z"
+        updatedAt: ""
+      - title: 申电云项目-表
+        url: >-
+          https://www.yuque.com/andandeguanghui/olcilk#%20%E9%82%80%E8%AF%B7%E4%BD%A0%E5%85%B1%E5%90%8C%E7%BC%96%E8%BE%91%E7%9F%A5%E8%AF%86%E5%BA%93%E3%80%8A%E7%94%B3%E7%94%B5%E4%BA%91%E9%A1%B9%E7%9B%AE-%E8%A1%A8%E3%80%8B
+        tags: []
+        desc: ""
+        addedAt: "2026-02-06T05:45:45.000Z"
+        updatedAt: ""
+  - id: ""
+    name: 未分组
+    items:
+      - title: 我家云刷OMV记录-更新至2020-1-8 - 知乎
+        url: https://zhuanlan.zhihu.com/p/101705429
+        tags: []
+        desc: ""
+        addedAt: "2020-05-12T03:33:36.000Z"
+        updatedAt: ""
+      - title: 整合汉化补丁下载界面
+        url: https://modpack.cfpa.team/
+        tags: []
+        desc: ""
+        addedAt: "2020-05-12T14:05:16.000Z"
+        updatedAt: ""
+      - title: X-Forwarded-For - 维基百科，自由的百科全书
+        url: https://zh.wikipedia.org/wiki/X-Forwarded-For
+        tags: []
+        desc: ""
+        addedAt: "2020-07-23T03:21:13.000Z"
+        updatedAt: ""
+      - title: Navicat Premium 15.0.30 中文破解版 for Mac 强大的数据库管理工具
+        url: https://macwk.com/soft/navicat-premium
+        tags: []
+        desc: ""
+        addedAt: "2021-09-29T03:23:34.000Z"
+        updatedAt: ""
+      - title: Navicat Premium 12破解版激活（全新注册机） - 笨手笨脚 - 博客园
+        url: https://www.cnblogs.com/wei9593/p/11907307.html
+        tags: []
+        desc: ""
+        addedAt: "2020-05-10T07:30:55.000Z"
+        updatedAt: ""
+      - title: Index of /LEDE_X64_fw867/ - KoolShare 固件下载服务器
+        url: https://firmware.koolshare.cn/LEDE_X64_fw867/
+        tags: []
+        desc: ""
+        addedAt: "2020-04-28T12:20:35.000Z"
+        updatedAt: ""
+      - title: 书荒求书_网络小说推荐 - 推书君
+        url: https://www.tuishujun.com/
+        tags: []
+        desc: ""
+        addedAt: "2019-11-05T06:26:14.000Z"
+        updatedAt: ""
+      - title: "craigslist: 上海 工作，公寓，出售，服务，社区和活动"
+        url: https://shanghai.craigslist.org/
+        tags: []
+        desc: ""
+        addedAt: "2019-06-06T06:01:38.000Z"
+        updatedAt: ""
+      - title: Index of /gnu/gcc/gcc-6.1.0
+        url: http://ftp.gnu.org/gnu/gcc/gcc-6.1.0/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-20T08:46:46.000Z"
+        updatedAt: ""
+      - title: 你的第一个Linux内核补丁 | So Long
+        url: https://etsai.site/2019/04/18/your-first-linux-kernel-patch/
+        tags: []
+        desc: ""
+        addedAt: "2019-04-25T02:46:07.000Z"
+        updatedAt: ""
+      - title: Linux命令大全(手册)_Linux常用命令行实例详解_Linux命令学习手册
+        url: http://man.linuxde.net/
+        tags: []
+        desc: ""
+        addedAt: "2019-02-28T04:11:34.000Z"
+        updatedAt: ""
+      - title: 软件包管理_Linux命令大全
+        url: http://man.linuxde.net/sub/%E8%BD%AF%E4%BB%B6%E5%8C%85%E7%AE%A1%E7%90%86
+        tags: []
+        desc: ""
+        addedAt: "2019-03-01T02:16:46.000Z"
+        updatedAt: ""
+      - title: MacBook Pro上完美使用IKBC C87机械键盘 · hshsh's little site
+        url: http://hshsh.me/post/2017-03-04-ikbc-keyboard-on-mac/
+        tags: []
+        desc: ""
+        addedAt: "2019-01-22T06:04:28.000Z"
+        updatedAt: ""
+      - title: "Best laptops 2019: the best laptops money can buy | TechRadar"
+        url: https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+        tags: []
+        desc: ""
+        addedAt: "2019-01-29T10:28:19.000Z"
+        updatedAt: ""
+      - title: Type-C / 雷电 3 转接头踩坑记 - 少数派
+        url: https://sspai.com/post/54953
+        tags: []
+        desc: ""
+        addedAt: "2019-10-23T09:35:16.000Z"
+        updatedAt: ""
+      - title: 在WSL2（用于Linux的Windows子系统v2）用命令行安装docker及docker compose - 个人文章 - SegmentFault 思否
+        url: https://segmentfault.com/a/1190000041451724
+        tags: []
+        desc: ""
+        addedAt: "2023-05-26T02:42:48.000Z"
+        updatedAt: ""
+      - title: Jable.TV | 免費高清AV在線看 | J片 AV看到飽
+        url: https://jable.tv/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-24T14:37:28.000Z"
+        updatedAt: ""
+      - title: Hay AV Streaming Free Japanese Adult Video -Chinese Subtitles / 中文字幕 - HD Online
+        url: https://hayav.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-24T14:38:01.000Z"
+        updatedAt: ""
+      - title: 在线观看高清Jav，免费和高质量的Jav
+        url: https://njav.tv/zh
+        tags: []
+        desc: ""
+        addedAt: "2023-08-24T14:38:29.000Z"
+        updatedAt: ""
+      - title: Xslist.org - 健康的宅男偶像专题网站
+        url: https://xslist.org/zh
+        tags: []
+        desc: ""
+        addedAt: "2023-08-08T14:31:53.000Z"
+        updatedAt: ""
+      - title: TinEye Reverse Image Search
+        url: https://tineye.com/
+        tags: []
+        desc: ""
+        addedAt: "2023-08-08T14:33:03.000Z"
+        updatedAt: ""
+      - title: 免費成人視頻, 性愛視頻, XXX圖片, 性感女孩 - XNXX.COM
+        url: https://www.xnxx.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T15:07:13.000Z"
+        updatedAt: ""
+      - title: 免費成人視頻 - XVIDEOS.COM
+        url: https://www.xvideos.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-04-22T15:07:59.000Z"
+        updatedAt: ""
+      - title: 免费色情视频及性爱影片 – A片，X级，色情片分享网站 | Pornhub
+        url: https://cn.pornhub.com/
+        tags: []
+        desc: ""
+        addedAt: "2024-10-01T17:14:32.000Z"
+        updatedAt: ""
+      - title: 色花堂-98堂 - Powered by Discuz!
+        url: https://sehuatang.net/
+        tags: []
+        desc: ""
+        addedAt: "2024-10-01T17:16:00.000Z"
+        updatedAt: ""
+      - title: Porn Dude – 2024年最好的色情网站和免费色情视频网站列表！
+        url: https://theporndude.com/zh
+        tags: []
+        desc: ""
+        addedAt: "2024-11-02T16:37:28.000Z"
+        updatedAt: ""
+      - title: Netflav - 無修正 / Uncensored
+        url: https://www.netflav.com/uncensored
+        tags: []
+        desc: ""
+        addedAt: "2024-12-19T16:09:29.000Z"
+        updatedAt: ""
+      - title: ACG港湾 | 游戏分享的港湾
+        url: https://www.acggw.me/#term-1
+        tags: []
+        desc: ""
+        addedAt: "2025-01-10T16:39:14.000Z"
+        updatedAt: ""
+      - title: 尼特与天使家族 Neet And Angel V1.32 官方中文步兵版【4.6G】-PC软件下载，安卓软件下载，单机游戏下载，破解游戏下载，小妖怪分享网 xyg688.com
+        url: https://www.xyg688.com/post-24433.html
+        tags: []
+        desc: ""
+        addedAt: "2025-01-10T16:58:43.000Z"
+        updatedAt: ""
+      - title: 在线观看 大乳房 AV，免费 大乳房 AV 在线观看 - 123AV
+        url: https://123av.com/zh/dm2/genres/big-tits
+        tags: []
+        desc: ""
+        addedAt: "2025-01-13T16:11:15.000Z"
+        updatedAt: ""
+      - title: 在线观看高清AV | 免费高质量AV - 24AV
+        url: https://24av.net/zh/dm3
+        tags: []
+        desc: ""
+        addedAt: "2025-02-04T17:32:39.000Z"
+        updatedAt: ""
+      - title: 免费色情视频和amp;XXX电影：色情视频网站 | xHamster
+        url: https://zh.xhamster.com/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-17T15:31:33.000Z"
+        updatedAt: ""
+      - title: 13av.com-高清免費在綫觀看日本JAV
+        url: https://13av.com/
+        tags: []
+        desc: ""
+        addedAt: "2025-02-23T14:15:27.000Z"
+        updatedAt: ""
+      - title: MissAV | 免費高清AV在線看
+        url: https://missav.ws/dm42
+        tags: []
+        desc: ""
+        addedAt: "2025-02-23T14:16:46.000Z"
+        updatedAt: ""
+      - title: SkrBT - 专业的种子搜索、磁力链接搜索引擎
+        url: https://skrbtso.top/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-06T15:23:05.000Z"
+        updatedAt: ""
+      - title: 磁力下载完全攻略！💻PC/手机双端满速神器｜🚨封杀前必存的12个磁力搜索资源站｜win满速设置教程｜🚀迅雷破解版实测｜红孩儿redman – 红孩儿Redman
+        url: https://redman.blog/index.php/2025/03/27/magnet01/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-06T15:52:53.000Z"
+        updatedAt: ""
+      - title: 吴签磁力 - 最懂你的磁力链接搜索引擎
+        url: https://wuqianso.top/
+        tags: []
+        desc: ""
+        addedAt: "2025-08-06T15:53:29.000Z"
+        updatedAt: ""
+      - title: 百度网盘资源分享 – Telegram
+        url: https://t.me/s/BaiduCloudDisk?q=%23%E6%97%A0%E6%8D%9F%E9%9F%B3%E4%B9%90
+        tags: []
+        desc: ""
+        addedAt: "2025-09-23T04:25:20.000Z"
+        updatedAt: ""
+      - title: 🎬 阿里云盘资源 🆙 🚦 – Telegram
+        url: https://t.me/s/zaihuayun?after=88122
+        tags: []
+        desc: ""
+        addedAt: "2025-09-23T04:33:16.000Z"
+        updatedAt: ""
+      - title: 农夫山泉
+        url: https://qqq.nfsq.us/#/dashboard
+        tags: []
+        desc: ""
+        addedAt: "2026-03-03T16:01:53.000Z"
+        updatedAt: ""

@@ -1,0 +1,33 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/api/Dockerfile
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4175
+      WEB_ROOT: /web
+      CONFIG_ROOT: /config
+      BOOKMARK_DB: /data/bookmark.db
+    volumes:
+      - ./web:/web:ro
+      - ./config:/config:ro
+      - ./data:/data
+    expose:
+      - "4175"
+
+  nginx:
+    build:
+      context: .
+      dockerfile: docker/nginx/Dockerfile
+    environment:
+      BASIC_AUTH_USER: ${BASIC_AUTH_USER:-}
+      BASIC_AUTH_PASSWORD: ${BASIC_AUTH_PASSWORD:-}
+      API_UPSTREAM: api:4175
+    ports:
+      - "8080:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+      - ./config:/etc/bookmark-config:ro
+    depends_on:
+      - api

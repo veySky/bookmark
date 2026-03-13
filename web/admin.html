@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>书签管理</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__row">
+        <div class="header__brand">书签管理</div>
+        <div class="header__actions">
+          <div id="userInfo" class="userInfo" style="display: none; align-items: center; gap: 8px;">
+            <span class="avatar" id="userAvatar"></span>
+            <span id="userName" style="font-size: 14px; color: var(--muted);"></span>
+          </div>
+          <label class="fileBtn">
+            打开 YAML/JSON
+            <input id="openConfigFile" type="file" accept=".yml,.yaml,.json,application/json,text/yaml" />
+          </label>
+          <label class="fileBtn">
+            导入书签 HTML
+            <input id="importHtmlFile" type="file" accept=".html,text/html" />
+          </label>
+          <button id="exportYamlBtn" type="button">导出 YAML</button>
+          <button id="exportJsonBtn" type="button">导出 JSON</button>
+          <button id="saveToDbBtn" type="button">保存到数据库</button>
+          <a id="openViewLink" class="fileBtn" href="./index.html" target="_blank" rel="noopener noreferrer">展示页</a>
+        </div>
+      </div>
+      <div class="header__row header__row--tools">
+        <div class="tool tool--grow">
+          <label for="searchInput">搜索</label>
+          <input id="searchInput" type="search" placeholder="标题 / URL / 描述 / 标签 / 分组" />
+        </div>
+        <div class="tool">
+          <label for="sortSelect">排序</label>
+          <select id="sortSelect">
+            <option value="titleAsc">标题 A→Z</option>
+            <option value="titleDesc">标题 Z→A</option>
+            <option value="addedDesc">新增时间 新→旧</option>
+            <option value="addedAsc">新增时间 旧→新</option>
+          </select>
+        </div>
+        <div class="tool">
+          <label for="showDeletedToggle">已删除</label>
+          <input id="showDeletedToggle" type="checkbox" />
+        </div>
+        <div class="tool">
+          <button id="selectAllBtn" type="button">全选</button>
+          <button id="clearSelectionBtn" type="button">清空</button>
+          <button id="deleteSelectedBtn" type="button" disabled>删除选中</button>
+          <button id="addBookmarkBtn" type="button">添加书签</button>
+        </div>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </header>
+    <main class="main">
+      <aside class="sidebar">
+        <div class="sidebar__title">分组</div>
+        <ul id="groupList" class="groupList"></ul>
+      </aside>
+      <section class="content">
+        <div class="content__header">
+          <div id="contentTitle" class="content__title"></div>
+          <div id="contentMeta" class="content__meta"></div>
+        </div>
+        <div id="bookmarkList" class="bookmarkList"></div>
+      </section>
+    </main>
+    
+    <!-- 添加书签模态框 -->
+    <div id="addBookmarkModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">添加书签</h3>
+          <button id="closeAddModal" type="button" class="close-btn">×</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="newBookmarkTitle">标题</label>
+            <input id="newBookmarkTitle" type="text" placeholder="书签标题" />
+          </div>
+          <div class="form-group">
+            <label for="newBookmarkUrl">URL</label>
+            <input id="newBookmarkUrl" type="url" placeholder="https://example.com" />
+          </div>
+          <div class="form-group">
+            <label for="newBookmarkDesc">描述</label>
+            <textarea id="newBookmarkDesc" rows="3" placeholder="书签描述（可选）"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="newBookmarkTags">标签（逗号分隔）</label>
+            <input id="newBookmarkTags" type="text" placeholder="标签 1, 标签 2" />
+          </div>
+          <div class="form-group">
+            <label for="newBookmarkGroup">分组</label>
+            <select id="newBookmarkGroup"></select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelAddBtn" type="button">取消</button>
+          <button id="confirmAddBtn" type="button">确定</button>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
